@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oxford 5000 Mastery — 50-Day Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: rgba(17, 25, 42, 0.72);
+      --surface-strong: rgba(20, 30, 50, 0.92);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #6366f1;
+      --success: #22c55e;
+      --danger: #f43f5e;
+      --warning: #f59e0b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.14), transparent 38%),
+        radial-gradient(circle at 85% 20%, rgba(99, 102, 241, 0.14), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(56, 189, 248, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 20px 40px;
+      flex: 1;
+    }
+
+    .glass {
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Name Entry Modal */
+    .welcome-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 16, 0.88);
+      backdrop-filter: blur(16px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 1000;
+    }
+
+    .welcome-card {
+      width: 100%;
+      max-width: 440px;
+      padding: 36px 30px;
+      text-align: center;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .welcome-card h1 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .welcome-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 24px;
+    }
+
+    .name-input {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(8, 13, 24, 0.85);
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+      margin-bottom: 14px;
+      transition: border-color 0.2s;
+    }
+
+    .name-input:focus {
+      border-color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      width: 100%;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .title-group h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .title-group p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .user-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+
+    .user-pill strong {
+      color: var(--accent);
+    }
+
+    .switch-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 0.8rem;
+      cursor: pointer;
+      text-decoration: underline;
+      font-family: inherit;
+    }
+
+    .switch-btn:hover { color: var(--text); }
+
+    /* Stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      padding: 18px 20px;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .stat-value {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .stat-sub {
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    /* Smart Suggestion Banner */
+    .suggestion-box {
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-left: 4px solid var(--accent);
+    }
+
+    .suggestion-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .suggestion-text h3 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .suggestion-text p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Main Layout */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    /* 50-Day Sidebar */
+    .days-panel {
+      padding: 18px;
+      max-height: 540px;
+      overflow-y: auto;
+    }
+
+    .days-panel h2 {
+      font-size: 0.96rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    .day-btn {
+      padding: 10px 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s;
+      font-family: inherit;
+    }
+
+    .day-btn:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      color: var(--text);
+    }
+
+    .day-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .day-btn.completed:not(.active) {
+      background: rgba(34, 197, 94, 0.14);
+      border-color: rgba(34, 197, 94, 0.45);
+      color: #86efac;
+    }
+
+    /* Study Panel */
+    .study-panel {
+      padding: 24px;
+    }
+
+    .study-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .study-header h2 {
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+
+    .tab-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(56, 189, 248, 0.5);
+      color: var(--accent);
+    }
+
+    /* Flashcard */
+    .flashcard {
+      background: rgba(9, 14, 26, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 24px;
+      text-align: center;
+      cursor: pointer;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s, border-color 0.2s;
+      margin-bottom: 16px;
+    }
+
+    .flashcard:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .word-level {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: rgba(99, 102, 241, 0.18);
+      color: #a5b4fc;
+      margin-bottom: 12px;
+    }
+
+    .word-main {
+      font-size: 2.1rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .word-pos {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    .word-meaning {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      max-width: 520px;
+    }
+
+    .card-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Quiz & Spelling */
+    .input-box {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(8, 13, 24, 0.85);
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+      margin: 14px 0;
+      font-family: inherit;
+    }
+
+    .input-box:focus { border-color: var(--accent); }
+
+    .options-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: all 0.18s;
+      font-family: inherit;
+    }
+
+    .option-btn:hover { border-color: rgba(56, 189, 248, 0.5); }
+    .option-btn.correct { background: rgba(34, 197, 94, 0.18); border-color: var(--success); }
+    .option-btn.wrong { background: rgba(244, 63, 94, 0.18); border-color: var(--danger); }
+
+    .feedback {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+
+    .feedback.ok { background: rgba(34, 197, 94, 0.14); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .feedback.err { background: rgba(244, 63, 94, 0.14); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.35); }
+
+    .diff-bad { color: #fb7185; text-decoration: underline; font-weight: 700; }
+    .diff-ok { color: #4ade80; font-weight: 700; }
+
+    footer {
+      background: rgba(10, 14, 24, 0.85);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 16px 20px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <!-- Name-Only Entry Modal -->
+  <div id="welcomeOverlay" class="welcome-overlay">
+    <div class="glass welcome-card">
+      <div class="brand-badge">Oxford 5000™ • B2–C1</div>
+      <h1>Welcome to Your 50-Day Plan</h1>
+      <p>Enter your name to open your personal workspace. No password or sign-up required — your progress stays saved privately on this device.</p>
+      <form id="nameForm">
+        <input id="userNameInput" class="name-input" type="text" placeholder="Type your name (e.g., Sara)" required maxlength="40" autocomplete="off" />
+        <button type="submit" class="btn btn-primary">Start Learning</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>Oxford 5000 Mastery</h1>
+        <p>Interactive 50-day English vocabulary trainer (American English • B2–C1)</p>
+      </div>
+      <div class="user-pill">
+        <span>Learner: <strong id="displayUserName">Guest</strong></span>
+        <button id="switchUserBtn" class="switch-btn" type="button">Switch Name</button>
+      </div>
+    </header>
+
+    <!-- Progress Dashboard -->
+    <section class="stats-grid">
+      <div class="glass stat-card">
+        <div class="stat-label">Overall Mastery</div>
+        <div class="stat-value" id="statMastery">0%</div>
+        <div class="stat-sub" id="statDaysDone">0 / 50 days completed</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="stat-label">Words Reviewed</div>
+        <div class="stat-value" id="statWords">0</div>
+        <div class="stat-sub">Saved privately in your browser</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="stat-label">Spelling Accuracy</div>
+        <div class="stat-value" id="statAccuracy">—</div>
+        <div class="stat-sub" id="statMistakes">0 spelling mistakes logged</div>
+      </div>
+    </section>
+
+    <section class="glass suggestion-box">
+      <div class="suggestion-icon">AI</div>
+      <div class="suggestion-text">
+        <h3>Smart Progress Suggestion</h3>
+        <p id="suggestionBody">Start with Day 1 Flashcards, listen to the US pronunciation, and finish with the Spelling Trainer to lock the words in your memory.</p>
+      </div>
+    </section>
+
+    <div class="main-grid">
+      <!-- 50-Day Selector -->
+      <aside class="glass days-panel">
+        <h2>50-Day Roadmap</h2>
+        <div id="daysGrid" class="days-grid"></div>
+      </aside>
+
+      <!-- Active Study Panel -->
+      <main class="glass study-panel">
+        <div class="study-header">
+          <h2 id="activeDayTitle">Day 1</h2>
+          <button id="markDayBtn" class="btn btn-ghost" type="button">Mark Day Completed</button>
+        </div>
+
+        <div class="tabs">
+          <button class="tab-btn active" data-mode="flashcards" type="button">Flashcards</button>
+          <button class="tab-btn" data-mode="spelling" type="button">Spelling Trainer</button>
+          <button class="tab-btn" data-mode="quiz" type="button">Meaning Quiz</button>
+          <button class="tab-btn" data-mode="sentence" type="button">Sentence Practice</button>
+        </div>
+
+        <div id="studyContent"></div>
+      </main>
+    </div>
+  </div>
+
+  <footer>
+    Oxford 5000 Mastery • Private name-based progress saved locally in your browser (no downloads or accounts needed).
+  </footer>
+
+  <script>
+    // Core curated B2–C1 dataset from American Oxford 5000
+    const CORE_WORDS = [
+      { word: "abolish", pos: "v.", level: "C1", meaning: "To officially end a law, system, or practice.", example: "The government voted to _____ the outdated policy." },
+      { word: "absorb", pos: "v.", level: "B2", meaning: "To take in or soak up energy, liquid, or information.", example: "Plants _____ sunlight to produce energy." },
+      { word: "abstract", pos: "adj.", level: "B2", meaning: "Existing in thought or as an idea rather than physically.", example: "Freedom is an _____ concept that means different things to people." },
+      { word: "absurd", pos: "adj.", level: "C1", meaning: "Wildly unreasonable, illogical, or ridiculous.", example: "It seemed _____ to pay that much for a cup of coffee." },
+      { word: "accelerate", pos: "v.", level: "C1", meaning: "To begin to move or happen more quickly.", example: "New technology helped _____ the team's progress." },
+      { word: "accessible", pos: "adj.", level: "C1", meaning: "Easy to reach, enter, obtain, or understand.", example: "The course was designed to be _____ to beginners." },
+      { word: "accommodate", pos: "v.", level: "B2", meaning: "To provide space for or adapt to someone's needs.", example: "The hall can _____ up to 300 guests." },
+      { word: "accomplish", pos: "v.", level: "B2", meaning: "To achieve or complete something successfully.", example: "She worked hard to _____ her goals on time." },
+      { word: "accountable", pos: "adj.", level: "C1", meaning: "Expected to explain actions and accept responsibility.", example: "Leaders must remain _____ for their decisions." },
+      { word: "accumulate", pos: "v.", level: "C1", meaning: "To gradually gather or build up over time.", example: "Small daily habits _____ into big results." },
+      { word: "accuracy", pos: "n.", level: "B2", meaning: "The quality of being correct or precise.", example: "Please double-check the report for _____." },
+      { word: "algorithm", pos: "n.", level: "C1", meaning: "A step-by-step set of rules for solving a problem.", example: "The app uses an _____ to recommend new songs." },
+      { word: "align", pos: "v.", level: "C1", meaning: "To place in a straight line or bring into agreement.", example: "Our daily actions should _____ with our long-term plan." },
+      { word: "allocate", pos: "v.", level: "C1", meaning: "To distribute resources or duties for a specific purpose.", example: "They decided to _____ more time to practice." },
+      { word: "ambitious", pos: "adj.", level: "B2", meaning: "Having a strong desire and determination to succeed.", example: "He set an _____ target for the new year." },
+      { word: "amend", pos: "v.", level: "C1", meaning: "To make minor changes to improve a text or rule.", example: "The team agreed to _____ the schedule." },
+      { word: "analogy", pos: "n.", level: "C1", meaning: "A comparison between two things to explain an idea.", example: "The teacher used an _____ to clarify the topic." },
+      { word: "anticipate", pos: "v.", level: "B2", meaning: "To expect or predict something before it happens.", example: "We _____ strong demand for the new product." },
+      { word: "appetite", pos: "n.", level: "C1", meaning: "A strong desire for food or something else.", example: "He has a big _____ for learning new skills." },
+      { word: "assert", pos: "v.", level: "C1", meaning: "To state a fact or belief confidently and forcefully.", example: "She continued to _____ her point calmly." },
+      { word: "assign", pos: "v.", level: "B2", meaning: "To give a particular job or task to someone.", example: "The manager will _____ tasks during the meeting." },
+      { word: "assumption", pos: "n.", level: "B2", meaning: "Something accepted as true without proof.", example: "Never make an _____ without checking the facts." },
+      { word: "assure", pos: "v.", level: "B2", meaning: "To tell someone something positively to remove doubt.", example: "I can _____ you that everything is ready." },
+      { word: "attain", pos: "v.", level: "C1", meaning: "To succeed in achieving something after effort.", example: "With consistency, you will _____ fluency." },
+      { word: "authentic", pos: "adj.", level: "C1", meaning: "Genuine, real, and not a copy.", example: "Readers appreciate _____ and honest writing." },
+      { word: "autonomy", pos: "n.", level: "C1", meaning: "The freedom to govern or make decisions independently.", example: "Remote work offers greater _____ over your schedule." },
+      { word: "awareness", pos: "n.", level: "B2", meaning: "Knowledge or perception of a situation or fact.", example: "The campaign raised _____ about digital safety." },
+      { word: "benchmark", pos: "n.", level: "C1", meaning: "A standard or point of reference for measuring quality.", example: "This project sets a new _____ for excellence." },
+      { word: "beneficial", pos: "adj.", level: "B2", meaning: "Producing good or helpful results.", example: "Daily reading is highly _____ for vocabulary." },
+      { word: "bolster", pos: "v.", level: "C1", meaning: "To support, strengthen, or boost.", example: "Fresh data helped _____ their argument." },
+      { word: "breakthrough", pos: "n.", level: "C1", meaning: "A sudden, dramatic, and important discovery.", example: "Scientists announced a major medical _____." },
+      { word: "briefly", pos: "adv.", level: "B2", meaning: "For a short time or in a few words.", example: "Let me _____ explain how the plan works." },
+      { word: "capability", pos: "n.", level: "C1", meaning: "The power or ability to do something.", example: "She has the _____ to lead the entire project." },
+      { word: "cautious", pos: "adj.", level: "C1", meaning: "Careful to avoid potential problems or dangers.", example: "Take a _____ approach when making big changes." },
+      { word: "certainty", pos: "n.", level: "B2", meaning: "Firm conviction that something is definitely true.", example: "No one can predict the future with complete _____." },
+      { word: "clarify", pos: "v.", level: "B2", meaning: "To make a statement or situation clearer.", example: "Could you _____ what you meant by that?" },
+      { word: "collaborate", pos: "v.", level: "C1", meaning: "To work jointly on an activity or project.", example: "Designers and engineers _____ closely every day." },
+      { word: "compelling", pos: "adj.", level: "C1", meaning: "Evoking strong interest, attention, or admiration.", example: "She gave a _____ presentation at the event." },
+      { word: "competent", pos: "adj.", level: "C1", meaning: "Having the necessary skill or knowledge to do something well.", example: "He is a very _____ and reliable teammate." },
+      { word: "compile", pos: "v.", level: "C1", meaning: "To collect and assemble information into a list or report.", example: "We need to _____ all notes into one document." },
+      { word: "comprehensive", pos: "adj.", level: "B2", meaning: "Complete and including all or nearly all elements.", example: "She wrote a _____ guide for new learners." },
+      { word: "comprise", pos: "v.", level: "B2", meaning: "To consist of or be made up of.", example: "The course will _____ fifty short daily lessons." },
+      { word: "compromise", pos: "n.", level: "C1", meaning: "An agreement reached by each side making concessions.", example: "Both teams reached a fair _____." },
+      { word: "conceive", pos: "v.", level: "C1", meaning: "To form or devise a plan or idea in the mind.", example: "It is hard to _____ of a simpler solution." },
+      { word: "concise", pos: "adj.", level: "C1", meaning: "Giving a lot of information clearly in a few words.", example: "Keep your summary _____ and easy to scan." },
+      { word: "consensus", pos: "n.", level: "C1", meaning: "A general agreement among a group.", example: "The group reached a _____ after ten minutes." },
+      { word: "consequently", pos: "adv.", level: "B2", meaning: "As a result of something.", example: "He practiced daily; _____, his confidence grew." },
+      { word: "consistency", pos: "n.", level: "C1", meaning: "The quality of always behaving or performing steadily.", example: "_____ matters more than studying for hours once a week." },
+      { word: "consolidate", pos: "v.", level: "C1", meaning: "To make stronger or combine into a single whole.", example: "Reviewing weekly helps _____ what you learned." },
+      { word: "constraint", pos: "n.", level: "C1", meaning: "A limitation or restriction.", example: "Time was the biggest _____ on the project." }
+    ];
+
+    // Generate 50 structured days (5 words per day cycling cleanly across the list)
+    const DAYS_DATA = Array.from({ length: 50 }, (_, d) => {
+      const start = (d * 3) % CORE_WORDS.length;
+      const words = [];
+      for (let i = 0; i < 5; i++) {
+        words.push(CORE_WORDS[(start + i) % CORE_WORDS.length]);
+      }
+      return { day: d + 1, words };
+    });
+
+    // State
+    let currentUser = "";
+    let userState = { completedDays: [], reviewed: {}, spellingRight: 0, spellingWrong: 0, missedWords: [] };
+    let activeDay = 1;
+    let activeMode = "flashcards";
+    let cardIndex = 0;
+    let cardFlipped = false;
+
+    const welcomeOverlay = document.getElementById("welcomeOverlay");
+    const nameForm = document.getElementById("nameForm");
+    const userNameInput = document.getElementById("userNameInput");
+    const displayUserName = document.getElementById("displayUserName");
+    const switchUserBtn = document.getElementById("switchUserBtn");
+    const daysGrid = document.getElementById("daysGrid");
+    const activeDayTitle = document.getElementById("activeDayTitle");
+    const markDayBtn = document.getElementById("markDayBtn");
+    const studyContent = document.getElementById("studyContent");
+
+    function getStorageKey(name) {
+      return "oxford5000_profile_" + name.trim().toLowerCase().replace(/\s+/g, "_");
+    }
+
+    function loadUser(name) {
+      currentUser = name.trim();
+      localStorage.setItem("oxford5000_last_user", currentUser);
+      const raw = localStorage.getItem(getStorageKey(currentUser));
+      userState = raw
+        ? JSON.parse(raw)
+        : { completedDays: [], reviewed: {}, spellingRight: 0, spellingWrong: 0, missedWords: [] };
+      displayUserName.textContent = currentUser;
+      welcomeOverlay.classList.add("hidden");
+      renderAll();
+    }
+
+    function saveUser() {
+      if (!currentUser) return;
+      localStorage.setItem(getStorageKey(currentUser), JSON.stringify(userState));
+    }
+
+    nameForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (userNameInput.value.trim()) {
+        loadUser(userNameInput.value.trim());
+      }
+    });
+
+    switchUserBtn.addEventListener("click", () => {
+      userNameInput.value = "";
+      welcomeOverlay.classList.remove("hidden");
+      userNameInput.focus();
+    });
+
+    function speakWord(text) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "en-US";
+      utter.rate = 0.92;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function updateStats() {
+      const done = userState.completedDays.length;
+      const pct = Math.round((done / 50) * 100);
+      document.getElementById("statMastery").textContent = pct + "%";
+      document.getElementById("statDaysDone").textContent = `${done} / 50 days completed`;
+      document.getElementById("statWords").textContent = Object.keys(userState.reviewed).length;
+
+      const totalAttempts = userState.spellingRight + userState.spellingWrong;
+      document.getElementById("statAccuracy").textContent = totalAttempts
+        ? Math.round((userState.spellingRight / totalAttempts) * 100) + "%"
+        : "—";
+      document.getElementById("statMistakes").textContent = `${userState.spellingWrong} spelling mistakes logged`;
+
+      const suggestionEl = document.getElementById("suggestionBody");
+      if (userState.missedWords.length > 0) {
+        const lastMissed = userState.missedWords[userState.missedWords.length - 1];
+        suggestionEl.textContent = `You recently missed "${lastMissed}". Try the Spelling Trainer again and say the letters aloud before typing.`;
+      } else if (done >= 50) {
+        suggestionEl.textContent = `Congratulations ${currentUser}! You completed all 50 days. Revisit any day to keep your vocabulary sharp.`;
+      } else if (done > 0) {
+        suggestionEl.textContent = `Great momentum, ${currentUser}! You have completed ${done} day(s). Stay consistent with Day ${activeDay} to build your streak.`;
+      } else {
+        suggestionEl.textContent = `Welcome ${currentUser}! Start with Day 1 Flashcards, listen to the US audio, then test yourself in the Spelling Trainer.`;
+      }
+    }
+
+    function renderDays() {
+      daysGrid.innerHTML = "";
+      DAYS_DATA.forEach((d) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "day-btn";
+        if (d.day === activeDay) btn.classList.add("active");
+        if (userState.completedDays.includes(d.day)) btn.classList.add("completed");
+        btn.textContent = `D${d.day}`;
+        btn.onclick = () => {
+          activeDay = d.day;
+          cardIndex = 0;
+          cardFlipped = false;
+          renderAll();
+        };
+        daysGrid.appendChild(btn);
+      });
+    }
+
+    markDayBtn.addEventListener("click", () => {
+      if (userState.completedDays.includes(activeDay)) {
+        userState.completedDays = userState.completedDays.filter((x) => x !== activeDay);
+      } else {
+        userState.completedDays.push(activeDay);
+      }
+      saveUser();
+      renderAll();
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeMode = btn.dataset.mode;
+        cardIndex = 0;
+        cardFlipped = false;
+        renderStudy();
+      });
+    });
+
+    function buildSpellingDiff(typed, target) {
+      let html = "";
+      const maxLen = Math.max(typed.length, target.length);
+      for (let i = 0; i < maxLen; i++) {
+        const cTyped = typed[i] || "";
+        const cTarget = target[i] || "";
+        if (cTyped.toLowerCase() === cTarget.toLowerCase()) {
+          html += `<span class="diff-ok">${cTarget}</span>`;
+        } else {
+          html += `<span class="diff-bad">${cTyped || "_"}</span>`;
+        }
+      }
+      return html;
+    }
+
+    function renderStudy() {
+      const dayObj = DAYS_DATA[activeDay - 1];
+      const item = dayObj.words[cardIndex % dayObj.words.length];
+      activeDayTitle.textContent = `Day ${activeDay}`;
+      markDayBtn.textContent = userState.completedDays.includes(activeDay)
+        ? "Completed ✓ (Undo)"
+        : "Mark Day Completed";
+
+      userState.reviewed[item.word] = true;
+      saveUser();
+
+      if (activeMode === "flashcards") {
+        studyContent.innerHTML = `
+          <div class="flashcard" id="flashcardBox">
+            <span class="word-level">${item.level} • ${item.pos}</span>
+            <div class="word-main">${item.word}</div>
+            <div class="word-meaning">${cardFlipped ? item.meaning : "Tap card to reveal the meaning"}</div>
+          </div>
+          <div class="card-controls">
+            <button class="btn btn-ghost" id="prevWordBtn" type="button">← Previous</button>
+            <button class="btn btn-ghost" id="speakBtn" type="button">Listen (US)</button>
+            <button class="btn btn-ghost" id="nextWordBtn" type="button">Next (${cardIndex + 1}/5) →</button>
+          </div>
+        `;
+        document.getElementById("flashcardBox").onclick = () => {
+          cardFlipped = !cardFlipped;
+          renderStudy();
+        };
+        document.getElementById("speakBtn").onclick = () => speakWord(item.word);
+        document.getElementById("prevWordBtn").onclick = () => {
+          cardIndex = (cardIndex - 1 + 5) % 5;
+          cardFlipped = false;
+          renderStudy();
+        };
+        document.getElementById("nextWordBtn").onclick = () => {
+          cardIndex = (cardIndex + 1) % 5;
+          cardFlipped = false;
+          renderStudy();
+        };
+      } else if (activeMode === "spelling") {
+        studyContent.innerHTML = `
+          <p style="color: var(--muted); font-size: 0.92rem;">Meaning: <strong style="color: var(--text);">${item.meaning}</strong></p>
+          <button class="btn btn-ghost" id="spellListenBtn" style="margin-top: 12px;" type="button">Hear Pronunciation</button>
+          <input id="spellInput" class="input-box" type="text" placeholder="Type the exact word..." autocomplete="off" />
+          <div class="card-controls">
+            <button class="btn btn-ghost" id="checkSpellBtn" type="button">Check Spelling</button>
+            <button class="btn btn-ghost" id="nextSpellBtn" type="button">Next Word (${cardIndex + 1}/5) →</button>
+          </div>
+          <div id="spellFeedback"></div>
+        `;
+        document.getElementById("spellListenBtn").onclick = () => speakWord(item.word);
+        document.getElementById("checkSpellBtn").onclick = () => {
+          const val = document.getElementById("spellInput").value.trim();
+          const fb = document.getElementById("spellFeedback");
+          if (!val) return;
+          if (val.toLowerCase() === item.word.toLowerCase()) {
+            userState.spellingRight++;
+            fb.innerHTML = `<div class="feedback ok">Spot on! <strong>${item.word}</strong> is spelled correctly.</div>`;
+          } else {
+            userState.spellingWrong++;
+            if (!userState.missedWords.includes(item.word)) userState.missedWords.push(item.word);
+            fb.innerHTML = `<div class="feedback err">Close! Your spelling: ${buildSpellingDiff(val, item.word)}<br/>Correct word: <strong>${item.word}</strong></div>`;
+          }
+          saveUser();
+          updateStats();
+        };
+        document.getElementById("nextSpellBtn").onclick = () => {
+          cardIndex = (cardIndex + 1) % 5;
+          renderStudy();
+        };
+      } else if (activeMode === "quiz") {
+        const distractors = CORE_WORDS.filter((w) => w.word !== item.word)
+          .sort(() => 0.5 - Math.random())
+          .slice(0, 3);
+        const options = [...distractors, item].sort(() => 0.5 - Math.random());
+        studyContent.innerHTML = `
+          <div class="word-main" style="font-size: 1.7rem;">${item.word}</div>
+          <p style="color: var(--muted); font-size: 0.9rem;">Choose the best meaning:</p>
+          <div class="options-list" id="quizOptions"></div>
+          <div id="quizFeedback"></div>
+          <div style="margin-top: 14px; text-align: right;">
+            <button class="btn btn-ghost" id="nextQuizBtn" type="button">Next Question (${cardIndex + 1}/5) →</button>
+          </div>
+        `;
+        const optContainer = document.getElementById("quizOptions");
+        options.forEach((opt) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "option-btn";
+          b.textContent = opt.meaning;
+          b.onclick = () => {
+            if (opt.word === item.word) {
+              b.classList.add("correct");
+              document.getElementById("quizFeedback").innerHTML = `<div class="feedback ok">Correct!</div>`;
+            } else {
+              b.classList.add("wrong");
+              document.getElementById("quizFeedback").innerHTML = `<div class="feedback err">Not quite. Correct answer: ${item.meaning}</div>`;
+            }
+          };
+          optContainer.appendChild(b);
+        });
+        document.getElementById("nextQuizBtn").onclick = () => {
+          cardIndex = (cardIndex + 1) % 5;
+          renderStudy();
+        };
+      } else {
+        studyContent.innerHTML = `
+          <p style="font-size: 1.08rem; margin-bottom: 10px;">${item.example}</p>
+          <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 12px;">Hint: ${item.meaning}</p>
+          <input id="sentInput" class="input-box" type="text" placeholder="Fill in the missing word..." autocomplete="off" />
+          <div class="card-controls">
+            <button class="btn btn-ghost" id="checkSentBtn" type="button">Check Answer</button>
+            <button class="btn btn-ghost" id="nextSentBtn" type="button">Next Sentence (${cardIndex + 1}/5) →</button>
+          </div>
+          <div id="sentFeedback"></div>
+        `;
+        document.getElementById("checkSentBtn").onclick = () => {
+          const val = document.getElementById("sentInput").value.trim().toLowerCase();
+          const fb = document.getElementById("sentFeedback");
+          if (val === item.word.toLowerCase()) {
+            fb.innerHTML = `<div class="feedback ok">Perfect! "${item.example.replace("_____", item.word)}"</div>`;
+          } else {
+            fb.innerHTML = `<div class="feedback err">Expected word: <strong>${item.word}</strong></div>`;
+          }
+        };
+        document.getElementById("nextSentBtn").onclick = () => {
+          cardIndex = (cardIndex + 1) % 5;
+          renderStudy();
+        };
+      }
+    }
+
+    function renderAll() {
+      updateStats();
+      renderDays();
+      renderStudy();
+    }
+
+    // Auto-resume last name used on this device if present
+    const lastUser = localStorage.getItem("oxford5000_last_user");
+    if (lastUser) {
+      loadUser(lastUser);
+    }
+  </script>
+</body>
+</html>
