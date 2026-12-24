@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Oxford 5000 Mastery — 50-Day Plan</title>
+  <title>Oxford 5000 Mastery — 50-Day Plan (Complete PDF)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #070b14;
-      --surface: rgba(17, 25, 42, 0.72);
-      --surface-strong: rgba(20, 30, 50, 0.92);
+      --surface: rgba(17, 25, 42, 0.76);
       --border: rgba(148, 163, 184, 0.16);
       --text: #f1f5f9;
       --muted: #94a3b8;
@@ -19,11 +18,8 @@
       --accent-2: #6366f1;
       --success: #22c55e;
       --danger: #f43f5e;
-      --warning: #f59e0b;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background:
@@ -37,15 +33,7 @@
       flex-direction: column;
       line-height: 1.5;
     }
-
-    .container {
-      width: 100%;
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 24px 20px 40px;
-      flex: 1;
-    }
-
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 24px 20px 40px; flex: 1; }
     .glass {
       background: var(--surface);
       backdrop-filter: blur(14px);
@@ -54,462 +42,115 @@
       border-radius: 18px;
       box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
     }
-
-    /* Name Entry Modal */
     .welcome-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(5, 8, 16, 0.88);
-      backdrop-filter: blur(16px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 1000;
+      position: fixed; inset: 0; background: rgba(5, 8, 16, 0.9);
+      backdrop-filter: blur(16px); display: flex; align-items: center; justify-content: center;
+      padding: 20px; z-index: 1000;
     }
-
-    .welcome-card {
-      width: 100%;
-      max-width: 440px;
-      padding: 36px 30px;
-      text-align: center;
-    }
-
+    .welcome-card { width: 100%; max-width: 440px; padding: 36px 30px; text-align: center; }
     .brand-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      color: var(--accent);
-      font-size: 0.78rem;
-      font-weight: 600;
-      margin-bottom: 16px;
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--accent); font-size: 0.78rem; font-weight: 600; margin-bottom: 16px;
     }
-
-    .welcome-card h1 {
-      font-size: 1.7rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-      letter-spacing: -0.02em;
-    }
-
-    .welcome-card p {
-      color: var(--muted);
-      font-size: 0.94rem;
-      margin-bottom: 24px;
-    }
-
+    .welcome-card h1 { font-size: 1.7rem; font-weight: 800; margin-bottom: 10px; }
+    .welcome-card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 24px; }
     .name-input {
-      width: 100%;
-      padding: 14px 16px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(8, 13, 24, 0.85);
-      color: var(--text);
-      font-size: 1rem;
-      outline: none;
-      margin-bottom: 14px;
-      transition: border-color 0.2s;
+      width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border);
+      background: rgba(8, 13, 24, 0.85); color: var(--text); font-size: 1rem; outline: none; margin-bottom: 14px;
     }
-
-    .name-input:focus {
-      border-color: var(--accent);
-    }
-
+    .name-input:focus { border-color: var(--accent); }
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 12px;
-      border: 1px solid transparent;
-      font-size: 0.92rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      font-family: inherit;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 16px; border-radius: 12px; border: 1px solid transparent;
+      font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.2s; font-family: inherit;
     }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #fff;
-      width: 100%;
-    }
-
-    .btn-primary:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-    }
-
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.05);
-      border-color: var(--border);
-      color: var(--text);
-    }
-
-    .btn-ghost:hover {
-      background: rgba(255, 255, 255, 0.1);
-    }
-
-    /* Header */
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .title-group h1 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .title-group p {
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; width: 100%; }
+    .btn-ghost { background: rgba(255, 255, 255, 0.05); border-color: var(--border); color: var(--text); }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.1); }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+    .title-group h1 { font-size: 1.55rem; font-weight: 800; }
+    .title-group p { color: var(--muted); font-size: 0.88rem; }
     .user-pill {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      font-size: 0.88rem;
+      display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border); font-size: 0.88rem;
     }
-
-    .user-pill strong {
-      color: var(--accent);
-    }
-
-    .switch-btn {
-      background: none;
-      border: none;
-      color: var(--muted);
-      font-size: 0.8rem;
-      cursor: pointer;
-      text-decoration: underline;
-      font-family: inherit;
-    }
-
-    .switch-btn:hover { color: var(--text); }
-
-    /* Stats */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-
-    .stat-card {
-      padding: 18px 20px;
-    }
-
-    .stat-label {
-      color: var(--muted);
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 6px;
-    }
-
-    .stat-value {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--text);
-    }
-
-    .stat-sub {
-      font-size: 0.8rem;
-      color: var(--accent);
-      margin-top: 2px;
-    }
-
-    /* Smart Suggestion Banner */
-    .suggestion-box {
-      padding: 16px 20px;
-      margin-bottom: 22px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      border-left: 4px solid var(--accent);
-    }
-
+    .user-pill strong { color: var(--accent); }
+    .switch-btn { background: none; border: none; color: var(--muted); font-size: 0.8rem; cursor: pointer; text-decoration: underline; font-family: inherit; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .stat-card { padding: 18px 20px; }
+    .stat-label { color: var(--muted); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; margin-bottom: 6px; }
+    .stat-value { font-size: 1.65rem; font-weight: 800; }
+    .stat-sub { font-size: 0.8rem; color: var(--accent); margin-top: 2px; }
+    .suggestion-box { padding: 16px 20px; margin-bottom: 20px; display: flex; align-items: center; gap: 14px; border-left: 4px solid var(--accent); }
     .suggestion-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: rgba(56, 189, 248, 0.14);
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      flex-shrink: 0;
+      width: 38px; height: 38px; border-radius: 10px; background: rgba(56, 189, 248, 0.14);
+      color: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;
     }
-
-    .suggestion-text h3 {
-      font-size: 0.92rem;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-
-    .suggestion-text p {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    /* Main Layout */
-    .main-grid {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 20px;
-      align-items: start;
-    }
-
-    @media (max-width: 860px) {
-      .main-grid { grid-template-columns: 1fr; }
-    }
-
-    /* 50-Day Sidebar */
-    .days-panel {
-      padding: 18px;
-      max-height: 540px;
-      overflow-y: auto;
-    }
-
-    .days-panel h2 {
-      font-size: 0.96rem;
-      margin-bottom: 12px;
-      font-weight: 700;
-    }
-
-    .days-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-    }
-
+    .suggestion-text h3 { font-size: 0.92rem; font-weight: 700; margin-bottom: 2px; }
+    .suggestion-text p { font-size: 0.86rem; color: var(--muted); }
+    .main-grid { display: grid; grid-template-columns: 290px 1fr; gap: 20px; align-items: start; }
+    @media (max-width: 860px) { .main-grid { grid-template-columns: 1fr; } }
+    .days-panel { padding: 18px; max-height: 560px; overflow-y: auto; }
+    .days-panel h2 { font-size: 0.96rem; margin-bottom: 12px; font-weight: 700; }
+    .days-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
     .day-btn {
-      padding: 10px 4px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.18s;
-      font-family: inherit;
+      padding: 10px 4px; border-radius: 10px; border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03); color: var(--muted); font-size: 0.82rem; font-weight: 600; cursor: pointer;
     }
-
-    .day-btn:hover {
-      border-color: rgba(56, 189, 248, 0.5);
-      color: var(--text);
-    }
-
-    .day-btn.active {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #fff;
-      border-color: transparent;
-    }
-
-    .day-btn.completed:not(.active) {
-      background: rgba(34, 197, 94, 0.14);
-      border-color: rgba(34, 197, 94, 0.45);
-      color: #86efac;
-    }
-
-    /* Study Panel */
-    .study-panel {
-      padding: 24px;
-    }
-
-    .study-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    .study-header h2 {
-      font-size: 1.25rem;
-      font-weight: 800;
-    }
-
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-
+    .day-btn.active { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; border-color: transparent; }
+    .day-btn.completed:not(.active) { background: rgba(34, 197, 94, 0.14); border-color: rgba(34, 197, 94, 0.45); color: #86efac; }
+    .study-panel { padding: 24px; }
+    .study-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
     .tab-btn {
-      padding: 9px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--muted);
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-      font-family: inherit;
+      padding: 9px 14px; border-radius: 10px; border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04); color: var(--muted); font-size: 0.85rem; font-weight: 600; cursor: pointer;
     }
-
-    .tab-btn.active {
-      background: rgba(56, 189, 248, 0.16);
-      border-color: rgba(56, 189, 248, 0.5);
-      color: var(--accent);
-    }
-
-    /* Flashcard */
+    .tab-btn.active { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.5); color: var(--accent); }
     .flashcard {
-      background: rgba(9, 14, 26, 0.7);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 36px 24px;
-      text-align: center;
-      cursor: pointer;
-      min-height: 220px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      transition: transform 0.2s, border-color 0.2s;
-      margin-bottom: 16px;
+      background: rgba(9, 14, 26, 0.72); border: 1px solid var(--border); border-radius: 16px;
+      padding: 34px 24px; text-align: center; cursor: pointer; min-height: 220px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 16px;
     }
-
-    .flashcard:hover {
-      border-color: rgba(56, 189, 248, 0.4);
-      transform: translateY(-2px);
-    }
-
-    .word-level {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: rgba(99, 102, 241, 0.18);
-      color: #a5b4fc;
-      margin-bottom: 12px;
-    }
-
-    .word-main {
-      font-size: 2.1rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-      letter-spacing: -0.02em;
-    }
-
-    .word-pos {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 12px;
-    }
-
-    .word-meaning {
-      font-size: 1.05rem;
-      color: #e2e8f0;
-      max-width: 520px;
-    }
-
-    .card-controls {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    /* Quiz & Spelling */
+    .word-level { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; background: rgba(99, 102, 241, 0.18); color: #a5b4fc; margin-bottom: 10px; }
+    .word-main { font-size: 2.1rem; font-weight: 800; margin-bottom: 8px; }
+    .word-meaning { font-size: 1.02rem; color: #e2e8f0; max-width: 540px; }
+    .card-controls { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
     .input-box {
-      width: 100%;
-      padding: 13px 16px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(8, 13, 24, 0.85);
-      color: var(--text);
-      font-size: 1rem;
-      outline: none;
-      margin: 14px 0;
-      font-family: inherit;
+      width: 100%; padding: 13px 16px; border-radius: 12px; border: 1px solid var(--border);
+      background: rgba(8, 13, 24, 0.85); color: var(--text); font-size: 1rem; outline: none; margin: 14px 0;
     }
-
-    .input-box:focus { border-color: var(--accent); }
-
-    .options-list {
-      display: grid;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
+    .options-list { display: grid; gap: 10px; margin-top: 14px; }
     .option-btn {
-      width: 100%;
-      text-align: left;
-      padding: 13px 16px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text);
-      font-size: 0.94rem;
-      cursor: pointer;
-      transition: all 0.18s;
-      font-family: inherit;
+      width: 100%; text-align: left; padding: 13px 16px; border-radius: 12px;
+      border: 1px solid var(--border); background: rgba(255, 255, 255, 0.04); color: var(--text); font-size: 0.94rem; cursor: pointer;
     }
-
-    .option-btn:hover { border-color: rgba(56, 189, 248, 0.5); }
     .option-btn.correct { background: rgba(34, 197, 94, 0.18); border-color: var(--success); }
     .option-btn.wrong { background: rgba(244, 63, 94, 0.18); border-color: var(--danger); }
-
-    .feedback {
-      margin-top: 12px;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-    }
-
+    .feedback { margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 0.9rem; }
     .feedback.ok { background: rgba(34, 197, 94, 0.14); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.35); }
     .feedback.err { background: rgba(244, 63, 94, 0.14); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.35); }
-
     .diff-bad { color: #fb7185; text-decoration: underline; font-weight: 700; }
     .diff-ok { color: #4ade80; font-weight: 700; }
-
-    footer {
-      background: rgba(10, 14, 24, 0.85);
-      border-top: 1px solid var(--border);
-      text-align: center;
-      padding: 16px 20px;
-      font-size: 0.82rem;
-      color: var(--muted);
+    .word-list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 8px; margin-top: 16px; }
+    .word-chip {
+      padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03); font-size: 0.84rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer;
     }
-
+    .word-chip.active-chip { border-color: var(--accent); background: rgba(56, 189, 248, 0.12); }
+    footer { background: rgba(10, 14, 24, 0.85); border-top: 1px solid var(--border); text-align: center; padding: 16px 20px; font-size: 0.82rem; color: var(--muted); }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
-  <!-- Name-Only Entry Modal -->
   <div id="welcomeOverlay" class="welcome-overlay">
     <div class="glass welcome-card">
-      <div class="brand-badge">Oxford 5000™ • B2–C1</div>
+      <div class="brand-badge">Oxford 5000™ • Complete PDF</div>
       <h1>Welcome to Your 50-Day Plan</h1>
-      <p>Enter your name to open your personal workspace. No password or sign-up required — your progress stays saved privately on this device.</p>
+      <p>Enter your name to open your personal workspace. No password required — your progress is saved privately on this device.</p>
       <form id="nameForm">
-        <input id="userNameInput" class="name-input" type="text" placeholder="Type your name (e.g., Sara)" required maxlength="40" autocomplete="off" />
+        <input id="userNameInput" class="name-input" type="text" placeholder="Type your name (e.g., Ghala)" required maxlength="40" autocomplete="off" />
         <button type="submit" class="btn btn-primary">Start Learning</button>
       </form>
     </div>
@@ -519,7 +160,7 @@
     <header>
       <div class="title-group">
         <h1>Oxford 5000 Mastery</h1>
-        <p>Interactive 50-day English vocabulary trainer (American English • B2–C1)</p>
+        <p id="subtitleCount">Complete 50-day vocabulary plan extracted from American Oxford 5000 PDF</p>
       </div>
       <div class="user-pill">
         <span>Learner: <strong id="displayUserName">Guest</strong></span>
@@ -527,7 +168,6 @@
       </div>
     </header>
 
-    <!-- Progress Dashboard -->
     <section class="stats-grid">
       <div class="glass stat-card">
         <div class="stat-label">Overall Mastery</div>
@@ -537,7 +177,7 @@
       <div class="glass stat-card">
         <div class="stat-label">Words Reviewed</div>
         <div class="stat-value" id="statWords">0</div>
-        <div class="stat-sub">Saved privately in your browser</div>
+        <div class="stat-sub" id="statTotalPool">of 0 total PDF words</div>
       </div>
       <div class="glass stat-card">
         <div class="stat-label">Spelling Accuracy</div>
@@ -550,18 +190,16 @@
       <div class="suggestion-icon">AI</div>
       <div class="suggestion-text">
         <h3>Smart Progress Suggestion</h3>
-        <p id="suggestionBody">Start with Day 1 Flashcards, listen to the US pronunciation, and finish with the Spelling Trainer to lock the words in your memory.</p>
+        <p id="suggestionBody">Start with Day 1 Flashcards, listen to US pronunciation, and practice spelling daily.</p>
       </div>
     </section>
 
     <div class="main-grid">
-      <!-- 50-Day Selector -->
       <aside class="glass days-panel">
         <h2>50-Day Roadmap</h2>
         <div id="daysGrid" class="days-grid"></div>
       </aside>
 
-      <!-- Active Study Panel -->
       <main class="glass study-panel">
         <div class="study-header">
           <h2 id="activeDayTitle">Day 1</h2>
@@ -576,80 +214,41 @@
         </div>
 
         <div id="studyContent"></div>
+        <div id="dayWordList" class="word-list-grid"></div>
       </main>
     </div>
   </div>
 
   <footer>
-    Oxford 5000 Mastery • Private name-based progress saved locally in your browser (no downloads or accounts needed).
+    Oxford 5000 Mastery • Name-based local browser storage • Zero downloads or sign-ups.
   </footer>
 
   <script>
-    // Core curated B2–C1 dataset from American Oxford 5000
-    const CORE_WORDS = [
-      { word: "abolish", pos: "v.", level: "C1", meaning: "To officially end a law, system, or practice.", example: "The government voted to _____ the outdated policy." },
-      { word: "absorb", pos: "v.", level: "B2", meaning: "To take in or soak up energy, liquid, or information.", example: "Plants _____ sunlight to produce energy." },
-      { word: "abstract", pos: "adj.", level: "B2", meaning: "Existing in thought or as an idea rather than physically.", example: "Freedom is an _____ concept that means different things to people." },
-      { word: "absurd", pos: "adj.", level: "C1", meaning: "Wildly unreasonable, illogical, or ridiculous.", example: "It seemed _____ to pay that much for a cup of coffee." },
-      { word: "accelerate", pos: "v.", level: "C1", meaning: "To begin to move or happen more quickly.", example: "New technology helped _____ the team's progress." },
-      { word: "accessible", pos: "adj.", level: "C1", meaning: "Easy to reach, enter, obtain, or understand.", example: "The course was designed to be _____ to beginners." },
-      { word: "accommodate", pos: "v.", level: "B2", meaning: "To provide space for or adapt to someone's needs.", example: "The hall can _____ up to 300 guests." },
-      { word: "accomplish", pos: "v.", level: "B2", meaning: "To achieve or complete something successfully.", example: "She worked hard to _____ her goals on time." },
-      { word: "accountable", pos: "adj.", level: "C1", meaning: "Expected to explain actions and accept responsibility.", example: "Leaders must remain _____ for their decisions." },
-      { word: "accumulate", pos: "v.", level: "C1", meaning: "To gradually gather or build up over time.", example: "Small daily habits _____ into big results." },
-      { word: "accuracy", pos: "n.", level: "B2", meaning: "The quality of being correct or precise.", example: "Please double-check the report for _____." },
-      { word: "algorithm", pos: "n.", level: "C1", meaning: "A step-by-step set of rules for solving a problem.", example: "The app uses an _____ to recommend new songs." },
-      { word: "align", pos: "v.", level: "C1", meaning: "To place in a straight line or bring into agreement.", example: "Our daily actions should _____ with our long-term plan." },
-      { word: "allocate", pos: "v.", level: "C1", meaning: "To distribute resources or duties for a specific purpose.", example: "They decided to _____ more time to practice." },
-      { word: "ambitious", pos: "adj.", level: "B2", meaning: "Having a strong desire and determination to succeed.", example: "He set an _____ target for the new year." },
-      { word: "amend", pos: "v.", level: "C1", meaning: "To make minor changes to improve a text or rule.", example: "The team agreed to _____ the schedule." },
-      { word: "analogy", pos: "n.", level: "C1", meaning: "A comparison between two things to explain an idea.", example: "The teacher used an _____ to clarify the topic." },
-      { word: "anticipate", pos: "v.", level: "B2", meaning: "To expect or predict something before it happens.", example: "We _____ strong demand for the new product." },
-      { word: "appetite", pos: "n.", level: "C1", meaning: "A strong desire for food or something else.", example: "He has a big _____ for learning new skills." },
-      { word: "assert", pos: "v.", level: "C1", meaning: "To state a fact or belief confidently and forcefully.", example: "She continued to _____ her point calmly." },
-      { word: "assign", pos: "v.", level: "B2", meaning: "To give a particular job or task to someone.", example: "The manager will _____ tasks during the meeting." },
-      { word: "assumption", pos: "n.", level: "B2", meaning: "Something accepted as true without proof.", example: "Never make an _____ without checking the facts." },
-      { word: "assure", pos: "v.", level: "B2", meaning: "To tell someone something positively to remove doubt.", example: "I can _____ you that everything is ready." },
-      { word: "attain", pos: "v.", level: "C1", meaning: "To succeed in achieving something after effort.", example: "With consistency, you will _____ fluency." },
-      { word: "authentic", pos: "adj.", level: "C1", meaning: "Genuine, real, and not a copy.", example: "Readers appreciate _____ and honest writing." },
-      { word: "autonomy", pos: "n.", level: "C1", meaning: "The freedom to govern or make decisions independently.", example: "Remote work offers greater _____ over your schedule." },
-      { word: "awareness", pos: "n.", level: "B2", meaning: "Knowledge or perception of a situation or fact.", example: "The campaign raised _____ about digital safety." },
-      { word: "benchmark", pos: "n.", level: "C1", meaning: "A standard or point of reference for measuring quality.", example: "This project sets a new _____ for excellence." },
-      { word: "beneficial", pos: "adj.", level: "B2", meaning: "Producing good or helpful results.", example: "Daily reading is highly _____ for vocabulary." },
-      { word: "bolster", pos: "v.", level: "C1", meaning: "To support, strengthen, or boost.", example: "Fresh data helped _____ their argument." },
-      { word: "breakthrough", pos: "n.", level: "C1", meaning: "A sudden, dramatic, and important discovery.", example: "Scientists announced a major medical _____." },
-      { word: "briefly", pos: "adv.", level: "B2", meaning: "For a short time or in a few words.", example: "Let me _____ explain how the plan works." },
-      { word: "capability", pos: "n.", level: "C1", meaning: "The power or ability to do something.", example: "She has the _____ to lead the entire project." },
-      { word: "cautious", pos: "adj.", level: "C1", meaning: "Careful to avoid potential problems or dangers.", example: "Take a _____ approach when making big changes." },
-      { word: "certainty", pos: "n.", level: "B2", meaning: "Firm conviction that something is definitely true.", example: "No one can predict the future with complete _____." },
-      { word: "clarify", pos: "v.", level: "B2", meaning: "To make a statement or situation clearer.", example: "Could you _____ what you meant by that?" },
-      { word: "collaborate", pos: "v.", level: "C1", meaning: "To work jointly on an activity or project.", example: "Designers and engineers _____ closely every day." },
-      { word: "compelling", pos: "adj.", level: "C1", meaning: "Evoking strong interest, attention, or admiration.", example: "She gave a _____ presentation at the event." },
-      { word: "competent", pos: "adj.", level: "C1", meaning: "Having the necessary skill or knowledge to do something well.", example: "He is a very _____ and reliable teammate." },
-      { word: "compile", pos: "v.", level: "C1", meaning: "To collect and assemble information into a list or report.", example: "We need to _____ all notes into one document." },
-      { word: "comprehensive", pos: "adj.", level: "B2", meaning: "Complete and including all or nearly all elements.", example: "She wrote a _____ guide for new learners." },
-      { word: "comprise", pos: "v.", level: "B2", meaning: "To consist of or be made up of.", example: "The course will _____ fifty short daily lessons." },
-      { word: "compromise", pos: "n.", level: "C1", meaning: "An agreement reached by each side making concessions.", example: "Both teams reached a fair _____." },
-      { word: "conceive", pos: "v.", level: "C1", meaning: "To form or devise a plan or idea in the mind.", example: "It is hard to _____ of a simpler solution." },
-      { word: "concise", pos: "adj.", level: "C1", meaning: "Giving a lot of information clearly in a few words.", example: "Keep your summary _____ and easy to scan." },
-      { word: "consensus", pos: "n.", level: "C1", meaning: "A general agreement among a group.", example: "The group reached a _____ after ten minutes." },
-      { word: "consequently", pos: "adv.", level: "B2", meaning: "As a result of something.", example: "He practiced daily; _____, his confidence grew." },
-      { word: "consistency", pos: "n.", level: "C1", meaning: "The quality of always behaving or performing steadily.", example: "_____ matters more than studying for hours once a week." },
-      { word: "consolidate", pos: "v.", level: "C1", meaning: "To make stronger or combine into a single whole.", example: "Reviewing weekly helps _____ what you learned." },
-      { word: "constraint", pos: "n.", level: "C1", meaning: "A limitation or restriction.", example: "Time was the biggest _____ on the project." }
-    ];
+    const ALL_WORDS = [{"w": "Abolish", "p": "v.", "l": "C1"}, {"w": "abortion", "p": "n.", "l": "C1"}, {"w": "absence", "p": "n.", "l": "C1"}, {"w": "absent", "p": "adj.", "l": "C1"}, {"w": "absorb", "p": "v.", "l": "B2"}, {"w": "abstract", "p": "adj.", "l": "B2"}, {"w": "absurd", "p": "adj.", "l": "C1"}, {"w": "abuse", "p": "n., v.", "l": "C1"}, {"w": "academy", "p": "n.", "l": "C1"}, {"w": "accelerate", "p": "v.", "l": "C1"}, {"w": "accent", "p": "n.", "l": "B2"}, {"w": "acceptance", "p": "n.", "l": "C1"}, {"w": "accessible", "p": "adj.", "l": "C1"}, {"w": "accessory", "p": "n.", "l": "C1"}, {"w": "accidentally", "p": "adv.", "l": "B2"}, {"w": "accommodate", "p": "v.", "l": "B2"}, {"w": "accommodation", "p": "n.", "l": "B2"}, {"w": "accomplish", "p": "v.", "l": "B2"}, {"w": "accomplishment", "p": "n.", "l": "C1"}, {"w": "accordingly", "p": "adv.", "l": "C1"}, {"w": "accountability", "p": "n.", "l": "C1"}, {"w": "accountable", "p": "adj.", "l": "C1"}, {"w": "accountant", "p": "n.", "l": "B2"}, {"w": "accumulate", "p": "v.", "l": "C1"}, {"w": "accumulation", "p": "n.", "l": "C1"}, {"w": "accuracy", "p": "n.", "l": "B2"}, {"w": "accurately", "p": "adv.", "l": "B2"}, {"w": "accusation", "p": "n.", "l": "C1"}, {"w": "accused", "p": "n.", "l": "C1"}, {"w": "alert", "p": "v., n., adj.", "l": "C1"}, {"w": "alien n. B2,", "p": "adj.", "l": "C1"}, {"w": "algorithm", "p": "n.", "l": "C1"}, {"w": "align", "p": "v.", "l": "C1"}, {"w": "alignment", "p": "n.", "l": "C1"}, {"w": "alike", "p": "adv., adj.", "l": "C1"}, {"w": "allegation", "p": "n.", "l": "C1"}, {"w": "allege", "p": "v.", "l": "C1"}, {"w": "allegedly", "p": "adv.", "l": "C1"}, {"w": "alliance", "p": "n.", "l": "C1"}, {"w": "allocate", "p": "v.", "l": "C1"}, {"w": "allocation", "p": "n.", "l": "C1"}, {"w": "allowance", "p": "n.", "l": "C1"}, {"w": "all-time", "p": "adj.", "l": "C1"}, {"w": "ally", "p": "n.", "l": "C1"}, {"w": "alongside", "p": "prep.", "l": "B2"}, {"w": "altogether", "p": "adv.", "l": "B2"}, {"w": "aluminum", "p": "n.", "l": "C1"}, {"w": "amateur", "p": "adj., n.", "l": "C1"}, {"w": "ambassador", "p": "n.", "l": "C1"}, {"w": "ambitious", "p": "adj.", "l": "B2"}, {"w": "ambulance", "p": "n.", "l": "B2"}, {"w": "amend", "p": "v.", "l": "C1"}, {"w": "amendment", "p": "n.", "l": "C1"}, {"w": "amid", "p": "prep.", "l": "C1"}, {"w": "amusing", "p": "adj.", "l": "B2"}, {"w": "analogy", "p": "n.", "l": "C1"}, {"w": "analyst", "p": "n.", "l": "B2"}, {"w": "analytics", "p": "n.", "l": "C1"}, {"w": "ancestor", "p": "n.", "l": "B2"}, {"w": "anchor", "p": "n.", "l": "C1"}, {"w": "acid n. B2,", "p": "adj.", "l": "C1"}, {"w": "acquisition", "p": "n.", "l": "C1"}, {"w": "acre", "p": "n.", "l": "B2"}, {"w": "angel", "p": "n.", "l": "C1"}, {"w": "activate", "p": "v.", "l": "B2"}, {"w": "activation", "p": "n.", "l": "C1"}, {"w": "activist", "p": "n.", "l": "C1"}, {"w": "acute", "p": "adj.", "l": "C1"}, {"w": "adaptation", "p": "n.", "l": "C1"}, {"w": "addiction", "p": "n.", "l": "B2"}, {"w": "additionally", "p": "adv.", "l": "B2"}, {"w": "adequate", "p": "adj.", "l": "B2"}, {"w": "adhere", "p": "v.", "l": "C1"}, {"w": "adjacent", "p": "adj.", "l": "C1"}, {"w": "adjust", "p": "v.", "l": "B2"}, {"w": "adjustment", "p": "n.", "l": "C1"}, {"w": "administer", "p": "v.", "l": "C1"}, {"w": "animation", "p": "n.", "l": "B2"}, {"w": "annually", "p": "adv.", "l": "B2"}, {"w": "anonymous", "p": "adj.", "l": "C1"}, {"w": "anticipate", "p": "v.", "l": "B2"}, {"w": "anxiety", "p": "n.", "l": "B2"}, {"w": "apology", "p": "n.", "l": "B2"}, {"w": "apparel", "p": "n.", "l": "C1"}, {"w": "appealing", "p": "adj.", "l": "C1"}, {"w": "appetite", "p": "n.", "l": "C1"}, {"w": "assert", "p": "v.", "l": "C1"}, {"w": "assertion", "p": "n.", "l": "C1"}, {"w": "asset", "p": "n.", "l": "B2"}, {"w": "assign", "p": "v.", "l": "B2"}, {"w": "assistance", "p": "n.", "l": "B2"}, {"w": "assumption", "p": "n.", "l": "B2"}, {"w": "assurance", "p": "n.", "l": "C1"}, {"w": "assure", "p": "v.", "l": "B2"}, {"w": "astonishing", "p": "adj.", "l": "B2"}, {"w": "asylum", "p": "n.", "l": "C1"}, {"w": "athletic", "p": "adj.", "l": "B2"}, {"w": "attachment", "p": "n.", "l": "C1"}, {"w": "attain", "p": "v.", "l": "C1"}, {"w": "attendance", "p": "n.", "l": "C1"}, {"w": "attribute", "p": "v., n.", "l": "C1"}, {"w": "auction", "p": "n.", "l": "C1"}, {"w": "audit", "p": "n.", "l": "C1"}, {"w": "authentic", "p": "adj.", "l": "C1"}, {"w": "authorize", "p": "v.", "l": "C1"}, {"w": "auto", "p": "n.", "l": "C1"}, {"w": "autonomy", "p": "n.", "l": "C1"}, {"w": "autumn", "p": "n.", "l": "C1"}, {"w": "availability", "p": "n.", "l": "C1"}, {"w": "await", "p": "v.", "l": "C1"}, {"w": "awareness", "p": "n.", "l": "B2"}, {"w": "awkward", "p": "adj.", "l": "C1"}, {"w": "backdrop", "p": "n.", "l": "C1"}, {"w": "backing", "p": "n.", "l": "C1"}, {"w": "backup", "p": "n.", "l": "C1"}, {"w": "badge", "p": "n.", "l": "B2"}, {"w": "bail", "p": "n.", "l": "C1"}, {"w": "balanced", "p": "adj.", "l": "B2"}, {"w": "ballet", "p": "n.", "l": "B2"}, {"w": "balloon", "p": "n.", "l": "B2"}, {"w": "ballot", "p": "n.", "l": "C1"}, {"w": "bang", "p": "v., n.", "l": "C1"}, {"w": "bankruptcy", "p": "n.", "l": "C1"}, {"w": "banner", "p": "n.", "l": "C1"}, {"w": "bare", "p": "adj.", "l": "C1"}, {"w": "barely", "p": "adv.", "l": "B2"}, {"w": "bargain", "p": "n.", "l": "B2"}, {"w": "basket", "p": "n.", "l": "B2"}, {"w": "applaud", "p": "v.", "l": "C1"}, {"w": "barrel", "p": "n.", "l": "C1"}, {"w": "applicable", "p": "adj.", "l": "C1"}, {"w": "basement", "p": "n.", "l": "B2"}, {"w": "applicant", "p": "n.", "l": "B2"}, {"w": "appoint", "p": "v.", "l": "C1"}, {"w": "bass", "p": "n.", "l": "C1"}, {"w": "administrative", "p": "adj.", "l": "C1"}, {"w": "administrator", "p": "n.", "l": "C1"}, {"w": "admission", "p": "n.", "l": "C1"}, {"w": "appreciation", "p": "n.", "l": "C1"}, {"w": "architectural", "p": "adj.", "l": "C1"}, {"w": "archive", "p": "n.", "l": "C1"}, {"w": "adolescent", "p": "n.", "l": "C1"}, {"w": "adoption", "p": "n.", "l": "C1"}, {"w": "adverse", "p": "adj.", "l": "C1"}, {"w": "advocate", "p": "n., v.", "l": "C1"}, {"w": "aesthetic", "p": "adj.", "l": "C1"}, {"w": "affection", "p": "n.", "l": "C1"}, {"w": "affordable", "p": "adj.", "l": "B2"}, {"w": "aftermath", "p": "n.", "l": "C1"}, {"w": "aged", "p": "adj.", "l": "B2"}, {"w": "aggression", "p": "n.", "l": "C1"}, {"w": "agricultural", "p": "adj.", "l": "C1"}, {"w": "agriculture", "p": "n.", "l": "B2"}, {"w": "aide", "p": "n.", "l": "C1"}, {"w": "arena", "p": "n.", "l": "C1"}, {"w": "arm", "p": "v.", "l": "C1"}, {"w": "array", "p": "n.", "l": "C1"}, {"w": "arrow", "p": "n.", "l": "B2"}, {"w": "articulate", "p": "v.", "l": "C1"}, {"w": "artwork", "p": "n.", "l": "B2"}, {"w": "ash", "p": "n.", "l": "C1"}, {"w": "aspiration", "p": "n.", "l": "C1"}, {"w": "aspire", "p": "v.", "l": "C1"}, {"w": "assassination", "p": "n.", "l": "C1"}, {"w": "assault", "p": "n., v.", "l": "C1"}, {"w": "assemble", "p": "v.", "l": "C1"}, {"w": "assembly", "p": "n.", "l": "C1"}, {"w": "bat n. B2,", "p": "v.", "l": "C1"}, {"w": "battlefield", "p": "n.", "l": "C1"}, {"w": "bay", "p": "n.", "l": "B2"}, {"w": "beam", "p": "n.", "l": "C1"}, {"w": "beast", "p": "n.", "l": "C1"}, {"w": "behalf", "p": "n.", "l": "C1"}, {"w": "beverage", "p": "n.", "l": "C1"}, {"w": "bias", "p": "n.", "l": "B2"}, {"w": "bid", "p": "n., v.", "l": "B2"}, {"w": "billionaire", "p": "n.", "l": "B2"}, {"w": "bind", "p": "v.", "l": "C1"}, {"w": "biography", "p": "n.", "l": "C1"}, {"w": "biological", "p": "adj.", "l": "B2"}, {"w": "bishop", "p": "n.", "l": "C1"}, {"w": "bizarre", "p": "adj.", "l": "C1"}, {"w": "blade", "p": "n.", "l": "C1"}, {"w": "blanket", "p": "n.", "l": "B2"}, {"w": "blast", "p": "n., v.", "l": "C1"}, {"w": "bleed", "p": "v.", "l": "C1"}, {"w": "blend", "p": "v., n.", "l": "C1"}, {"w": "bless", "p": "v.", "l": "C1"}, {"w": "blessing", "p": "n.", "l": "C1"}, {"w": "blow", "p": "n.", "l": "C1"}, {"w": "boast", "p": "v.", "l": "C1"}, {"w": "bold", "p": "adj.", "l": "B2"}, {"w": "bolster", "p": "v.", "l": "C1"}, {"w": "bombing", "p": "n.", "l": "B2"}, {"w": "bonus", "p": "n.", "l": "C1"}, {"w": "booking", "p": "n.", "l": "C1"}, {"w": "boom", "p": "n.", "l": "C1"}, {"w": "boost", "p": "v., n.", "l": "C1"}, {"w": "bounce", "p": "v.", "l": "C1"}, {"w": "bound", "p": "adj.", "l": "B2"}, {"w": "boundary", "p": "n.", "l": "C1"}, {"w": "bout", "p": "n.", "l": "C1"}, {"w": "bow", "p": "v., n.", "l": "C1"}, {"w": "brake", "p": "n., v.", "l": "B2"}, {"w": "breach", "p": "n., v.", "l": "C1"}, {"w": "breakdown", "p": "n.", "l": "C1"}, {"w": "breakthrough", "p": "n.", "l": "C1"}, {"w": "breed", "p": "v., n.", "l": "C1"}, {"w": "brick", "p": "n.", "l": "B2"}, {"w": "briefly", "p": "adv.", "l": "B2"}, {"w": "broadband", "p": "n.", "l": "C1"}, {"w": "broadcaster", "p": "n.", "l": "B2"}, {"w": "broadly", "p": "adv.", "l": "B2"}, {"w": "browser", "p": "n.", "l": "C1"}, {"w": "brutal", "p": "adj.", "l": "C1"}, {"w": "buck", "p": "n.", "l": "B2"}, {"w": "buddy", "p": "n.", "l": "C1"}, {"w": "buffer", "p": "n.", "l": "C1"}, {"w": "bug", "p": "n.", "l": "B2"}, {"w": "bulk", "p": "n.", "l": "C1"}, {"w": "bundle", "p": "n., v.", "l": "C1"}, {"w": "burden", "p": "n.", "l": "C1"}, {"w": "burial", "p": "n.", "l": "C1"}, {"w": "burst", "p": "v.", "l": "C1"}, {"w": "cabinet", "p": "n.", "l": "C1"}, {"w": "behavioral", "p": "adj.", "l": "C1"}, {"w": "beloved", "p": "adj.", "l": "C1"}, {"w": "bench", "p": "n.", "l": "C1"}, {"w": "buzz", "p": "v., n.", "l": "C1"}, {"w": "cabin", "p": "n.", "l": "B2"}, {"w": "benchmark", "p": "n.", "l": "C1"}, {"w": "beneath", "p": "prep.", "l": "C1"}, {"w": "beneficial", "p": "adj.", "l": "B2"}, {"w": "beneficiary", "p": "n.", "l": "C1"}, {"w": "beside", "p": "prep.", "l": "B2"}, {"w": "besides", "p": "prep., adv.", "l": "B2"}, {"w": "betray", "p": "v.", "l": "C1"}, {"w": "calculation", "p": "n.", "l": "C1"}, {"w": "canal", "p": "n.", "l": "B2"}, {"w": "cancellation", "p": "n.", "l": "C1"}, {"w": "candle", "p": "n.", "l": "B2"}, {"w": "canvas", "p": "n.", "l": "C1"}, {"w": "capability", "p": "n.", "l": "C1"}, {"w": "capitalism", "p": "n.", "l": "C1"}, {"w": "capitalist", "p": "adj.", "l": "C1"}, {"w": "caption", "p": "n., v.", "l": "B2"}, {"w": "carbon", "p": "n.", "l": "B2"}, {"w": "cargo", "p": "n.", "l": "C1"}, {"w": "carriage", "p": "n.", "l": "C1"}, {"w": "carve", "p": "v.", "l": "C1"}, {"w": "casino", "p": "n.", "l": "C1"}, {"w": "castle", "p": "n.", "l": "B2"}, {"w": "casual", "p": "adj.", "l": "B2"}, {"w": "casualty", "p": "n.", "l": "C1"}, {"w": "catalog", "p": "n.", "l": "C1"}, {"w": "cater", "p": "v.", "l": "C1"}, {"w": "cattle", "p": "n.", "l": "C1"}, {"w": "caution", "p": "n.", "l": "C1"}, {"w": "cautious", "p": "adj.", "l": "C1"}, {"w": "cave", "p": "n.", "l": "B2"}, {"w": "cease", "p": "v.", "l": "C1"}, {"w": "cemetery", "p": "n.", "l": "C1"}, {"w": "certainty", "p": "n.", "l": "B2"}, {"w": "certificate", "p": "n.", "l": "B2"}, {"w": "challenging", "p": "adj.", "l": "B2"}, {"w": "chamber", "p": "n.", "l": "C1"}, {"w": "championship", "p": "n.", "l": "B2"}, {"w": "chaos", "p": "n.", "l": "C1"}, {"w": "characterize", "p": "v.", "l": "C1"}, {"w": "charm", "p": "n.", "l": "C1"}, {"w": "charming", "p": "adj.", "l": "C1"}, {"w": "charter", "p": "n.", "l": "C1"}, {"w": "chase", "p": "v., n.", "l": "B2"}, {"w": "constitute", "p": "v.", "l": "C1"}, {"w": "comeback", "p": "n.", "l": "C1"}, {"w": "comedian", "p": "n.", "l": "B2"}, {"w": "comic", "p": "adj., n.", "l": "B2"}, {"w": "commander", "p": "n.", "l": "B2"}, {"w": "crown", "p": "n.", "l": "C1"}, {"w": "commence", "p": "v.", "l": "C1"}, {"w": "constitution", "p": "n.", "l": "C1"}, {"w": "constitutional", "p": "adj.", "l": "C1"}, {"w": "constraint", "p": "n.", "l": "C1"}, {"w": "consult", "p": "v.", "l": "B2"}, {"w": "crude", "p": "adj.", "l": "C1"}, {"w": "commentary", "p": "n.", "l": "C1"}, {"w": "commentator", "p": "n.", "l": "C1"}, {"w": "commerce", "p": "n.", "l": "C1"}, {"w": "commissioner", "p": "n.", "l": "C1"}, {"w": "commodity", "p": "n.", "l": "C1"}, {"w": "communist", "p": "adj.", "l": "C1"}, {"w": "companion", "p": "n.", "l": "C1"}, {"w": "comparable", "p": "adj.", "l": "C1"}, {"w": "comparative", "p": "adj.", "l": "B2"}, {"w": "compassion", "p": "n.", "l": "C1"}, {"w": "compel", "p": "v.", "l": "C1"}, {"w": "compelling", "p": "adj.", "l": "C1"}, {"w": "compensate", "p": "v.", "l": "C1"}, {"w": "compensation", "p": "n.", "l": "C1"}, {"w": "competence", "p": "n.", "l": "C1"}, {"w": "competent", "p": "adj.", "l": "C1"}, {"w": "compile", "p": "v.", "l": "C1"}, {"w": "complement", "p": "v.", "l": "C1"}, {"w": "completion", "p": "n.", "l": "B2"}, {"w": "complexity", "p": "n.", "l": "C1"}, {"w": "compliance", "p": "n.", "l": "C1"}, {"w": "complication", "p": "n.", "l": "C1"}, {"w": "comply", "p": "v.", "l": "C1"}, {"w": "compose", "p": "v.", "l": "B2"}, {"w": "composition", "p": "n.", "l": "C1"}, {"w": "consultant", "p": "n.", "l": "B2"}, {"w": "consultation", "p": "n.", "l": "C1"}, {"w": "consumption", "p": "n.", "l": "B2"}, {"w": "contemplate", "p": "v.", "l": "C1"}, {"w": "contempt", "p": "n.", "l": "C1"}, {"w": "contend", "p": "v.", "l": "C1"}, {"w": "contender", "p": "n.", "l": "C1"}, {"w": "content", "p": "adj.", "l": "C1"}, {"w": "contention", "p": "n.", "l": "C1"}, {"w": "continually", "p": "adv.", "l": "C1"}, {"w": "contractor", "p": "n.", "l": "C1"}, {"w": "contrary", "p": "adj., n.", "l": "C1"}, {"w": "contributor", "p": "n.", "l": "C1"}, {"w": "controversial", "p": "adj.", "l": "B2"}, {"w": "controversy", "p": "n.", "l": "B2"}, {"w": "convenience", "p": "n.", "l": "B2"}, {"w": "convention", "p": "n.", "l": "B2"}, {"w": "conventional", "p": "adj.", "l": "B2"}, {"w": "conversion", "p": "n.", "l": "C1"}, {"w": "convey", "p": "v.", "l": "B2"}, {"w": "convict", "p": "v.", "l": "C1"}, {"w": "conviction", "p": "n.", "l": "C1"}, {"w": "convincing", "p": "adj.", "l": "B2"}, {"w": "cooperate", "p": "v.", "l": "C1"}, {"w": "cooperation", "p": "n.", "l": "C1"}, {"w": "cooperative", "p": "adj.", "l": "C1"}, {"w": "coordinate", "p": "v.", "l": "C1"}, {"w": "coordination", "p": "n.", "l": "C1"}, {"w": "coordinator", "p": "n.", "l": "C1"}, {"w": "cheek", "p": "n.", "l": "B2"}, {"w": "composer", "p": "n.", "l": "B2"}, {"w": "cheer", "p": "v., n.", "l": "B2"}, {"w": "chill", "p": "n., v.", "l": "C1"}, {"w": "compound", "p": "n.", "l": "B2"}, {"w": "choir", "p": "n.", "l": "C1"}, {"w": "comprehensive", "p": "adj.", "l": "B2"}, {"w": "chop", "p": "v.", "l": "B2"}, {"w": "comprise", "p": "v.", "l": "B2"}, {"w": "chronic", "p": "adj.", "l": "C1"}, {"w": "compromise", "p": "n., v.", "l": "C1"}, {"w": "cop", "p": "n.", "l": "B2"}, {"w": "chunk", "p": "n.", "l": "C1"}, {"w": "compulsory", "p": "adj.", "l": "B2"}, {"w": "circuit", "p": "n.", "l": "B2"}, {"w": "conceal", "p": "v.", "l": "C1"}, {"w": "circulate", "p": "v.", "l": "C1"}, {"w": "circulation", "p": "n.", "l": "C1"}, {"w": "citizenship", "p": "n.", "l": "C1"}, {"w": "civic", "p": "adj.", "l": "C1"}, {"w": "civilian", "p": "n., adj.", "l": "C1"}, {"w": "civilization", "p": "n.", "l": "B2"}, {"w": "clarify", "p": "v.", "l": "B2"}, {"w": "clarity", "p": "n.", "l": "C1"}, {"w": "clash", "p": "n.", "l": "C1"}, {"w": "classification", "p": "n.", "l": "C1"}, {"w": "classify", "p": "v.", "l": "B2"}, {"w": "concede", "p": "v.", "l": "C1"}, {"w": "conceive", "p": "v.", "l": "C1"}, {"w": "concession", "p": "n.", "l": "C1"}, {"w": "concrete", "p": "adj., n.", "l": "B2"}, {"w": "condemn", "p": "v.", "l": "C1"}, {"w": "confess", "p": "v.", "l": "C1"}, {"w": "confession", "p": "n.", "l": "C1"}, {"w": "configuration", "p": "n.", "l": "C1"}, {"w": "confine", "p": "v.", "l": "C1"}, {"w": "confirmation", "p": "n.", "l": "C1"}, {"w": "confront", "p": "v.", "l": "C1"}, {"w": "confrontation", "p": "n.", "l": "C1"}, {"w": "confusion", "p": "n.", "l": "B2"}, {"w": "congratulate", "p": "v.", "l": "C1"}, {"w": "cliff", "p": "n.", "l": "B2"}, {"w": "cling", "p": "v.", "l": "C1"}, {"w": "clinic", "p": "n.", "l": "B2"}, {"w": "clinical", "p": "adj.", "l": "C1"}, {"w": "congregation", "p": "n.", "l": "C1"}, {"w": "clip", "p": "n.", "l": "B2"}, {"w": "closure", "p": "n.", "l": "C1"}, {"w": "congressional", "p": "adj.", "l": "C1"}, {"w": "connectivity", "p": "n.", "l": "C1"}, {"w": "cluster", "p": "n.", "l": "C1"}, {"w": "conquer", "p": "v.", "l": "C1"}, {"w": "coalition", "p": "n.", "l": "C1"}, {"w": "conscience", "p": "n.", "l": "C1"}, {"w": "coastal", "p": "adj.", "l": "C1"}, {"w": "consciousness", "p": "n.", "l": "C1"}, {"w": "cocktail", "p": "n.", "l": "C1"}, {"w": "cognitive", "p": "adj.", "l": "C1"}, {"w": "coincide", "p": "v.", "l": "C1"}, {"w": "coincidence", "p": "n.", "l": "B2"}, {"w": "collaborate", "p": "v.", "l": "C1"}, {"w": "collaboration", "p": "n.", "l": "C1"}, {"w": "collective", "p": "adj.", "l": "C1"}, {"w": "collector", "p": "n.", "l": "B2"}, {"w": "collision", "p": "n.", "l": "C1"}, {"w": "colony", "p": "n.", "l": "B2"}, {"w": "colorful", "p": "adj.", "l": "B2"}, {"w": "columnist", "p": "n.", "l": "C1"}, {"w": "combat", "p": "n., v.", "l": "C1"}, {"w": "consecutive", "p": "adj.", "l": "C1"}, {"w": "consensus", "p": "n.", "l": "C1"}, {"w": "consent", "p": "n., v.", "l": "C1"}, {"w": "consequently", "p": "adv.", "l": "B2"}, {"w": "conservation", "p": "n.", "l": "B2"}, {"w": "conserve", "p": "v.", "l": "C1"}, {"w": "considerable", "p": "adj.", "l": "B2"}, {"w": "considerably", "p": "adv.", "l": "B2"}, {"w": "consistency", "p": "n.", "l": "C1"}, {"w": "consistently", "p": "adv.", "l": "B2"}, {"w": "console", "p": "n.", "l": "B2"}, {"w": "consolidate", "p": "v.", "l": "C1"}, {"w": "conspiracy", "p": "n.", "l": "B2"}, {"w": "cope", "p": "v.", "l": "B2"}, {"w": "copper", "p": "n.", "l": "C1"}, {"w": "copyright", "p": "n.", "l": "C1"}, {"w": "corporation", "p": "n.", "l": "B2"}, {"w": "correction", "p": "n.", "l": "C1"}, {"w": "correlate", "p": "v.", "l": "C1"}, {"w": "correlation", "p": "n.", "l": "C1"}, {"w": "correspond", "p": "v.", "l": "C1"}, {"w": "correspondent", "p": "n.", "l": "C1"}, {"w": "corresponding", "p": "adj.", "l": "C1"}, {"w": "corridor", "p": "n.", "l": "B2"}, {"w": "corrupt", "p": "adj.", "l": "C1"}, {"w": "corruption", "p": "n.", "l": "C1"}, {"w": "costly", "p": "adj.", "l": "C1"}, {"w": "councilor", "p": "n.", "l": "C1"}, {"w": "counseling", "p": "n.", "l": "C1"}, {"w": "counselor", "p": "n.", "l": "C1"}, {"w": "counter", "p": "n.", "l": "B2"}, {"w": "counterpart", "p": "n.", "l": "C1"}, {"w": "countless", "p": "adj.", "l": "C1"}, {"w": "coup", "p": "n.", "l": "C1"}, {"w": "courtesy", "p": "n.", "l": "C1"}, {"w": "coverage", "p": "n.", "l": "B2"}, {"w": "cowboy", "p": "n.", "l": "B2"}, {"w": "crack", "p": "v., n.", "l": "B2"}, {"w": "craft n. B2,", "p": "v.", "l": "C1"}, {"w": "crawl", "p": "v.", "l": "C1"}, {"w": "cruise", "p": "n., v.", "l": "B2"}, {"w": "crush", "p": "v.", "l": "C1"}, {"w": "cryptocurrency", "p": "n.", "l": "C1"}, {"w": "crystal", "p": "n.", "l": "C1"}, {"w": "cue", "p": "n.", "l": "B2"}, {"w": "cult", "p": "n., adj.", "l": "C1"}, {"w": "cultivate", "p": "v.", "l": "C1"}, {"w": "curiosity", "p": "n.", "l": "C1"}, {"w": "curious", "p": "adj.", "l": "B2"}, {"w": "curriculum", "p": "n.", "l": "B2"}, {"w": "custody", "p": "n.", "l": "C1"}, {"w": "cute", "p": "adj.", "l": "B2"}, {"w": "dairy", "p": "n., adj.", "l": "B2"}, {"w": "dam", "p": "n.", "l": "C1"}, {"w": "damaging", "p": "adj.", "l": "C1"}, {"w": "dare", "p": "v.", "l": "B2"}, {"w": "darkness", "p": "n.", "l": "B2"}, {"w": "database", "p": "n.", "l": "B2"}, {"w": "dawn", "p": "n.", "l": "C1"}, {"w": "deadline", "p": "n.", "l": "B2"}, {"w": "deadly", "p": "adj.", "l": "B2"}, {"w": "dealer", "p": "n.", "l": "B2"}, {"w": "debris", "p": "n.", "l": "C1"}, {"w": "debut", "p": "n.", "l": "C1"}, {"w": "decision-making", "p": "n.", "l": "C1"}, {"w": "decisive", "p": "adj.", "l": "C1"}, {"w": "deck", "p": "n.", "l": "B2"}, {"w": "declaration", "p": "n.", "l": "C1"}, {"w": "dedicated", "p": "adj.", "l": "C1"}, {"w": "dedication", "p": "n.", "l": "C1"}, {"w": "deed", "p": "n.", "l": "C1"}, {"w": "deem", "p": "v.", "l": "C1"}, {"w": "default", "p": "n.", "l": "C1"}, {"w": "defect", "p": "n.", "l": "C1"}, {"w": "defender", "p": "n.", "l": "B2"}, {"w": "defensive", "p": "adj.", "l": "C1"}, {"w": "deficiency", "p": "n.", "l": "C1"}, {"w": "deficit", "p": "n.", "l": "C1"}, {"w": "defy", "p": "v.", "l": "C1"}, {"w": "delegate", "p": "n.", "l": "C1"}, {"w": "delegation", "p": "n.", "l": "C1"}, {"w": "delete", "p": "v.", "l": "B2"}, {"w": "delicate", "p": "adj.", "l": "C1"}, {"w": "delighted", "p": "adj.", "l": "C1"}, {"w": "democracy", "p": "n.", "l": "B2"}, {"w": "democratic", "p": "adj.", "l": "B2"}, {"w": "demon", "p": "n.", "l": "C1"}, {"w": "demonstration", "p": "n.", "l": "B2"}, {"w": "denial", "p": "n.", "l": "C1"}, {"w": "denounce", "p": "v.", "l": "C1"}, {"w": "dense", "p": "adj.", "l": "C1"}, {"w": "density", "p": "n.", "l": "C1"}, {"w": "depart", "p": "v.", "l": "B2"}, {"w": "dependence", "p": "n.", "l": "C1"}, {"w": "dependent", "p": "adj.", "l": "B2"}, {"w": "depict", "p": "v.", "l": "C1"}, {"w": "deploy", "p": "v.", "l": "C1"}, {"w": "deployment", "p": "n.", "l": "C1"}, {"w": "deposit", "p": "n., v.", "l": "B2"}, {"w": "depression", "p": "n.", "l": "B2"}, {"w": "deprive", "p": "v.", "l": "C1"}, {"w": "deputy", "p": "n.", "l": "C1"}, {"w": "creativity", "p": "n.", "l": "B2"}, {"w": "creator", "p": "n.", "l": "C1"}, {"w": "derive", "p": "v.", "l": "B2"}, {"w": "credibility", "p": "n.", "l": "C1"}, {"w": "credible", "p": "adj.", "l": "C1"}, {"w": "creep", "p": "v.", "l": "C1"}, {"w": "critically", "p": "adv.", "l": "B2"}, {"w": "critique", "p": "n.", "l": "C1"}, {"w": "descend", "p": "v.", "l": "C1"}, {"w": "descent", "p": "n.", "l": "C1"}, {"w": "designate", "p": "v.", "l": "C1"}, {"w": "desirable", "p": "adj.", "l": "C1"}, {"w": "desktop", "p": "n.", "l": "C1"}, {"w": "desperately", "p": "adv.", "l": "B2"}, {"w": "destruction", "p": "n.", "l": "B2"}, {"w": "destructive", "p": "adj.", "l": "C1"}, {"w": "detain", "p": "v.", "l": "C1"}, {"w": "detection", "p": "n.", "l": "C1"}, {"w": "detention", "p": "n.", "l": "C1"}, {"w": "deteriorate", "p": "v.", "l": "C1"}, {"w": "determination", "p": "n.", "l": "B2"}, {"w": "devastate", "p": "v.", "l": "C1"}, {"w": "devastating", "p": "adj.", "l": "C1"}, {"w": "devil", "p": "n.", "l": "C1"}, {"w": "devise", "p": "v.", "l": "C1"}, {"w": "devote", "p": "v.", "l": "B2"}, {"w": "donation", "p": "n.", "l": "B2"}, {"w": "donor", "p": "n.", "l": "C1"}, {"w": "dose", "p": "n.", "l": "C1"}, {"w": "dot", "p": "n.", "l": "B2"}, {"w": "drain", "p": "v.", "l": "C1"}, {"w": "dramatically", "p": "adv.", "l": "B2"}, {"w": "drift", "p": "v.", "l": "C1"}, {"w": "driving", "p": "adj.", "l": "C1"}, {"w": "drone", "p": "n.", "l": "C1"}, {"w": "drought", "p": "n.", "l": "B2"}, {"w": "drown", "p": "v.", "l": "C1"}, {"w": "dual", "p": "adj.", "l": "C1"}, {"w": "dub", "p": "v.", "l": "C1"}, {"w": "dump", "p": "v.", "l": "B2"}, {"w": "duration", "p": "n.", "l": "B2"}, {"w": "dynamic", "p": "adj.", "l": "B2"}, {"w": "diabetes", "p": "n.", "l": "B2"}, {"w": "dull", "p": "adj.", "l": "B2"}, {"w": "diagnose", "p": "v.", "l": "C1"}, {"w": "diagnosis", "p": "n.", "l": "C1"}, {"w": "duo", "p": "n.", "l": "C1"}, {"w": "dictate", "p": "v.", "l": "C1"}, {"w": "differ", "p": "v.", "l": "B2"}, {"w": "differentiate", "p": "v.", "l": "C1"}, {"w": "eager", "p": "adj.", "l": "B2"}, {"w": "dignity", "p": "n.", "l": "C1"}, {"w": "ease", "p": "n., v.", "l": "C1"}, {"w": "echo", "p": "v., n.", "l": "C1"}, {"w": "ecological", "p": "adj.", "l": "C1"}, {"w": "dilemma", "p": "n.", "l": "C1"}, {"w": "dime", "p": "n.", "l": "B2"}, {"w": "dimension", "p": "n.", "l": "C1"}, {"w": "diminish", "p": "v.", "l": "C1"}, {"w": "dip", "p": "v.", "l": "C1"}, {"w": "diplomat", "p": "n.", "l": "C1"}, {"w": "diplomatic", "p": "n.", "l": "C1"}, {"w": "disability", "p": "n.", "l": "B2"}, {"w": "disabled", "p": "adj.", "l": "B2"}, {"w": "disagreement", "p": "n.", "l": "B2"}, {"w": "disappoint", "p": "v.", "l": "B2"}, {"w": "disappointment", "p": "n.", "l": "B2"}, {"w": "disastrous", "p": "adj.", "l": "C1"}, {"w": "discard", "p": "v.", "l": "C1"}, {"w": "discharge", "p": "v.", "l": "C1"}, {"w": "disclose", "p": "v.", "l": "C1"}, {"w": "disclosure", "p": "n.", "l": "C1"}, {"w": "discourage", "p": "v.", "l": "B2"}, {"w": "discourse", "p": "n.", "l": "C1"}, {"w": "discretion", "p": "n.", "l": "C1"}, {"w": "discrimination", "p": "n.", "l": "C1"}, {"w": "dismissal", "p": "n.", "l": "C1"}, {"w": "disorder", "p": "n.", "l": "B2"}, {"w": "displace", "p": "v.", "l": "C1"}, {"w": "earnings", "p": "n.", "l": "C1"}, {"w": "e-commerce", "p": "n.", "l": "C1"}, {"w": "economics", "p": "n.", "l": "B2"}, {"w": "economist", "p": "n.", "l": "B2"}, {"w": "ecosystem", "p": "n.", "l": "B2"}, {"w": "editorial", "p": "adj.", "l": "B2"}, {"w": "educator", "p": "n.", "l": "C1"}, {"w": "effectiveness", "p": "n.", "l": "C1"}, {"w": "efficiency", "p": "n.", "l": "C1"}, {"w": "efficiently", "p": "adv.", "l": "B2"}, {"w": "ego", "p": "n.", "l": "C1"}, {"w": "elaborate", "p": "adj.", "l": "C1"}, {"w": "elbow", "p": "n.", "l": "B2"}, {"w": "electoral", "p": "adj.", "l": "C1"}, {"w": "electronics", "p": "n.", "l": "B2"}, {"w": "elegant", "p": "adj.", "l": "B2"}, {"w": "elementary", "p": "adj.", "l": "B2"}, {"w": "elevate", "p": "v.", "l": "C1"}, {"w": "eligible", "p": "adj.", "l": "C1"}, {"w": "eliminate", "p": "v.", "l": "B2"}, {"w": "elite", "p": "n.", "l": "C1"}, {"w": "enterprise", "p": "n.", "l": "C1"}, {"w": "entertaining", "p": "adj.", "l": "B2"}, {"w": "enthusiast", "p": "n.", "l": "C1"}, {"w": "entitle", "p": "v.", "l": "C1"}, {"w": "entity", "p": "n.", "l": "C1"}, {"w": "entrepreneur", "p": "n.", "l": "B2"}, {"w": "envelope", "p": "n.", "l": "B2"}, {"w": "epidemic", "p": "n.", "l": "C1"}, {"w": "equality", "p": "n.", "l": "C1"}, {"w": "equation", "p": "n.", "l": "C1"}, {"w": "equip", "p": "v.", "l": "B2"}, {"w": "equity", "p": "n.", "l": "C1"}, {"w": "equivalent", "p": "n., adj.", "l": "B2"}, {"w": "era", "p": "n.", "l": "B2"}, {"w": "erect", "p": "v.", "l": "C1"}, {"w": "erupt", "p": "v.", "l": "B2"}, {"w": "escalate", "p": "v.", "l": "C1"}, {"w": "essence", "p": "n.", "l": "C1"}, {"w": "essentially", "p": "adv.", "l": "B2"}, {"w": "establishment", "p": "n.", "l": "C1"}, {"w": "ethic", "p": "n.", "l": "B2"}, {"w": "ethnic", "p": "adj.", "l": "B2"}, {"w": "evacuate", "p": "v.", "l": "C1"}, {"w": "evaluation", "p": "n.", "l": "B2"}, {"w": "evident", "p": "adj.", "l": "B2"}, {"w": "evoke", "p": "v.", "l": "C1"}, {"w": "evolution", "p": "n.", "l": "B2"}, {"w": "evolutionary", "p": "adj.", "l": "C1"}, {"w": "evolve", "p": "v.", "l": "B2"}, {"w": "exaggerate", "p": "v.", "l": "C1"}, {"w": "exceed", "p": "v.", "l": "B2"}, {"w": "excellence", "p": "n.", "l": "C1"}, {"w": "exception", "p": "n.", "l": "B2"}, {"w": "exceptional", "p": "adj.", "l": "C1"}, {"w": "excess", "p": "n., adj.", "l": "C1"}, {"w": "excessive", "p": "adj.", "l": "B2"}, {"w": "exclude", "p": "v.", "l": "B2"}, {"w": "exclusion", "p": "n.", "l": "C1"}, {"w": "exclusive", "p": "adj.", "l": "C1"}, {"w": "exclusively", "p": "adv.", "l": "C1"}, {"w": "execute", "p": "v.", "l": "C1"}, {"w": "execution", "p": "n.", "l": "C1"}, {"w": "fatal", "p": "adj.", "l": "C1"}, {"w": "fate", "p": "n.", "l": "C1"}, {"w": "favorable", "p": "adj.", "l": "C1"}, {"w": "felony", "p": "n.", "l": "C1"}, {"w": "feminist", "p": "adj., n.", "l": "C1"}, {"w": "fiber", "p": "n.", "l": "C1"}, {"w": "fierce", "p": "adj.", "l": "C1"}, {"w": "filmmaker", "p": "n.", "l": "C1"}, {"w": "filter", "p": "n., v.", "l": "C1"}, {"w": "fine", "p": "n., v.", "l": "C1"}, {"w": "firearm", "p": "n.", "l": "C1"}, {"w": "firefighter", "p": "n.", "l": "B2"}, {"w": "firework", "p": "n.", "l": "B2"}, {"w": "firm", "p": "adj.", "l": "B2"}, {"w": "firmly", "p": "adv.", "l": "B2"}, {"w": "fiscal", "p": "adj.", "l": "C1"}, {"w": "fit", "p": "n.", "l": "C1"}, {"w": "flavor", "p": "n.", "l": "B2"}, {"w": "flaw", "p": "n.", "l": "C1"}, {"w": "flawed", "p": "adj.", "l": "C1"}, {"w": "flee", "p": "v.", "l": "C1"}, {"w": "fleet", "p": "n.", "l": "C1"}, {"w": "flesh", "p": "n.", "l": "C1"}, {"w": "flexibility", "p": "n.", "l": "C1"}, {"w": "flourish", "p": "v.", "l": "C1"}, {"w": "fluid", "p": "n.", "l": "C1"}, {"w": "follower", "p": "n.", "l": "B2"}, {"w": "follow-up", "p": "adj., n.", "l": "C1"}, {"w": "fond", "p": "adj.", "l": "B2"}, {"w": "fool", "p": "n.", "l": "B2"}, {"w": "footage", "p": "n.", "l": "C1"}, {"w": "footprint", "p": "n.", "l": "B2"}, {"w": "forbid", "p": "v.", "l": "B2"}, {"w": "forecast", "p": "n., v.", "l": "B2"}, {"w": "forge", "p": "v.", "l": "C1"}, {"w": "format", "p": "n.", "l": "B2"}, {"w": "formation", "p": "n.", "l": "B2"}, {"w": "exile", "p": "n.", "l": "C1"}, {"w": "formerly", "p": "adv.", "l": "B2"}, {"w": "formula", "p": "n.", "l": "C1"}, {"w": "formulate", "p": "v.", "l": "C1"}, {"w": "forth", "p": "adv.", "l": "C1"}, {"w": "forthcoming", "p": "adj.", "l": "C1"}, {"w": "fortunate", "p": "adj.", "l": "B2"}, {"w": "embark", "p": "v.", "l": "C1"}, {"w": "embarrassment", "p": "n.", "l": "C1"}, {"w": "exotic", "p": "adj.", "l": "B2"}, {"w": "forum", "p": "n.", "l": "B2"}, {"w": "expansion", "p": "n.", "l": "B2"}, {"w": "fossil", "p": "n.", "l": "B2"}, {"w": "expedition", "p": "n.", "l": "B2"}, {"w": "foster", "p": "v.", "l": "C1"}, {"w": "expenditure", "p": "n.", "l": "C1"}, {"w": "foundation", "p": "n.", "l": "B2"}, {"w": "experimental", "p": "adj.", "l": "C1"}, {"w": "founder", "p": "n.", "l": "B2"}, {"w": "embrace", "p": "v.", "l": "B2"}, {"w": "expertise", "p": "n.", "l": "B2"}, {"w": "fraction", "p": "n.", "l": "B2"}, {"w": "emergence", "p": "n.", "l": "C1"}, {"w": "expire", "p": "v.", "l": "C1"}, {"w": "fragile", "p": "adj.", "l": "C1"}, {"w": "explicit", "p": "adj.", "l": "C1"}, {"w": "fragment", "p": "n.", "l": "B2"}, {"w": "exploit", "p": "v.", "l": "B2"}, {"w": "framework", "p": "n.", "l": "B2"}, {"w": "disposal", "p": "n.", "l": "C1"}, {"w": "dispose", "p": "v.", "l": "C1"}, {"w": "dispute", "p": "n., v.", "l": "C1"}, {"w": "disrupt", "p": "v.", "l": "C1"}, {"w": "disruption", "p": "n.", "l": "C1"}, {"w": "dissolve", "p": "v.", "l": "C1"}, {"w": "distant", "p": "adj.", "l": "B2"}, {"w": "distinct", "p": "adj.", "l": "B2"}, {"w": "distinction", "p": "n.", "l": "C1"}, {"w": "embassy", "p": "n.", "l": "C1"}, {"w": "embed", "p": "v.", "l": "C1"}, {"w": "embody", "p": "v.", "l": "C1"}, {"w": "emission", "p": "n.", "l": "B2"}, {"w": "empire", "p": "n.", "l": "B2"}, {"w": "empower", "p": "v.", "l": "C1"}, {"w": "enact", "p": "v.", "l": "C1"}, {"w": "encompass", "p": "v.", "l": "C1"}, {"w": "encouragement", "p": "n.", "l": "C1"}, {"w": "encouraging", "p": "adj.", "l": "C1"}, {"w": "endeavor", "p": "n.", "l": "C1"}, {"w": "distinctive", "p": "adj.", "l": "C1"}, {"w": "distinguish", "p": "v.", "l": "B2"}, {"w": "distract", "p": "v.", "l": "B2"}, {"w": "distress", "p": "n., v.", "l": "C1"}, {"w": "disturb", "p": "v.", "l": "B2"}, {"w": "disturbing", "p": "adj.", "l": "C1"}, {"w": "endless", "p": "adj.", "l": "C1"}, {"w": "dive", "p": "v., n.", "l": "B2"}, {"w": "diverse", "p": "adj.", "l": "B2"}, {"w": "diversity", "p": "n.", "l": "B2"}, {"w": "divert", "p": "v.", "l": "C1"}, {"w": "dividend", "p": "n.", "l": "C1"}, {"w": "endorse", "p": "v.", "l": "C1"}, {"w": "endorsement", "p": "n.", "l": "C1"}, {"w": "endure", "p": "v.", "l": "C1"}, {"w": "enforce", "p": "v.", "l": "C1"}, {"w": "exploitation", "p": "n.", "l": "C1"}, {"w": "explosive", "p": "adj., n.", "l": "C1"}, {"w": "exposure", "p": "n.", "l": "B2"}, {"w": "extension", "p": "n.", "l": "B2"}, {"w": "extensive", "p": "adj.", "l": "B2"}, {"w": "extract n. B2,", "p": "v.", "l": "C1"}, {"w": "extremist", "p": "n.", "l": "C1"}, {"w": "fabric", "p": "n.", "l": "B2"}, {"w": "fabulous", "p": "adj.", "l": "B2"}, {"w": "facilitate", "p": "v.", "l": "C1"}, {"w": "franchise", "p": "n.", "l": "C1"}, {"w": "frankly", "p": "adv.", "l": "C1"}, {"w": "fraud", "p": "n.", "l": "B2"}, {"w": "freely", "p": "adv.", "l": "C1"}, {"w": "frequent", "p": "adj.", "l": "B2"}, {"w": "freshman", "p": "n.", "l": "C1"}, {"w": "frustrated", "p": "adj.", "l": "C1"}, {"w": "frustrating", "p": "adj.", "l": "C1"}, {"w": "frustration", "p": "n.", "l": "C1"}, {"w": "fulfill", "p": "v.", "l": "B2"}, {"w": "faction", "p": "n.", "l": "C1"}, {"w": "full-time", "p": "adj./adv.", "l": "B2"}, {"w": "enforcement", "p": "n.", "l": "C1"}, {"w": "faculty", "p": "n.", "l": "B2"}, {"w": "functional", "p": "adj.", "l": "C1"}, {"w": "divorce", "p": "n., v.", "l": "B2"}, {"w": "engagement", "p": "n.", "l": "C1"}, {"w": "fade", "p": "v.", "l": "C1"}, {"w": "fundraising", "p": "n.", "l": "C1"}, {"w": "doctrine", "p": "n.", "l": "C1"}, {"w": "engaging", "p": "adj.", "l": "C1"}, {"w": "fairness", "p": "n.", "l": "C1"}, {"w": "funeral", "p": "n.", "l": "C1"}, {"w": "documentation", "p": "n.", "l": "C1"}, {"w": "enjoyable", "p": "adj.", "l": "B2"}, {"w": "fake", "p": "adj.", "l": "B2"}, {"w": "domain", "p": "n.", "l": "C1"}, {"w": "enrich", "p": "v.", "l": "C1"}, {"w": "fame", "p": "n.", "l": "B2"}, {"w": "dominance", "p": "n.", "l": "C1"}, {"w": "enroll", "p": "v.", "l": "C1"}, {"w": "dominant", "p": "adj.", "l": "B2"}, {"w": "ensue", "p": "v.", "l": "C1"}, {"w": "fantasy", "p": "n.", "l": "B2"}, {"w": "fare", "p": "n.", "l": "B2"}, {"w": "furious", "p": "adj.", "l": "B2"}, {"w": "gallon", "p": "n.", "l": "B2"}, {"w": "gambling", "p": "n.", "l": "C1"}, {"w": "gaming", "p": "n.", "l": "B2"}, {"w": "gathering", "p": "n.", "l": "C1"}, {"w": "gay", "p": "adj.", "l": "B2"}, {"w": "gaze", "p": "n., v.", "l": "C1"}, {"w": "gear", "p": "n.", "l": "C1"}, {"w": "gene", "p": "n.", "l": "B2"}, {"w": "generic", "p": "adj.", "l": "C1"}, {"w": "genetic", "p": "adj.", "l": "B2"}, {"w": "genius", "p": "n.", "l": "B2"}, {"w": "genocide", "p": "n.", "l": "C1"}, {"w": "genuine", "p": "adj.", "l": "B2"}, {"w": "genuinely", "p": "adv.", "l": "B2"}, {"w": "gesture", "p": "n.", "l": "B2"}, {"w": "gig", "p": "n.", "l": "C1"}, {"w": "glance", "p": "n., v.", "l": "C1"}, {"w": "glimpse", "p": "n.", "l": "C1"}, {"w": "globalization", "p": "n.", "l": "B2"}, {"w": "globe", "p": "n.", "l": "B2"}, {"w": "glorious", "p": "adj.", "l": "C1"}, {"w": "glory", "p": "n.", "l": "C1"}, {"w": "golden", "p": "adj.", "l": "B2"}, {"w": "goodness", "p": "n.", "l": "B2"}, {"w": "gorgeous", "p": "adj.", "l": "B2"}, {"w": "governance", "p": "n.", "l": "C1"}, {"w": "grace", "p": "n.", "l": "C1"}, {"w": "graphic", "p": "adj.", "l": "B2"}, {"w": "graphics", "p": "n.", "l": "B2"}, {"w": "grasp", "p": "v., n.", "l": "C1"}, {"w": "grave", "p": "n.", "l": "C1"}, {"w": "gravity", "p": "n.", "l": "C1"}, {"w": "greatly", "p": "adv.", "l": "B2"}, {"w": "greenhouse", "p": "n.", "l": "B2"}, {"w": "grid", "p": "n.", "l": "C1"}, {"w": "grief", "p": "n.", "l": "C1"}, {"w": "grind", "p": "v.", "l": "C1"}, {"w": "grip", "p": "n., v.", "l": "C1"}, {"w": "gross", "p": "adj.", "l": "C1"}, {"w": "guidance", "p": "n.", "l": "C1"}, {"w": "guideline", "p": "n.", "l": "B2"}, {"w": "guilt", "p": "n.", "l": "C1"}, {"w": "gut", "p": "n.", "l": "C1"}, {"w": "habitat", "p": "n.", "l": "B2"}, {"w": "hack", "p": "v., n.", "l": "C1"}, {"w": "hail", "p": "v.", "l": "C1"}, {"w": "halfway", "p": "adv.", "l": "C1"}, {"w": "halt", "p": "v., n.", "l": "C1"}, {"w": "hammer", "p": "n., v.", "l": "C1"}, {"w": "handful", "p": "n.", "l": "C1"}, {"w": "handling", "p": "n.", "l": "C1"}, {"w": "handy", "p": "adj.", "l": "C1"}, {"w": "harassment", "p": "n.", "l": "C1"}, {"w": "harbor", "p": "n.", "l": "B2"}, {"w": "hardware", "p": "n.", "l": "C1"}, {"w": "harmony", "p": "n.", "l": "C1"}, {"w": "harsh", "p": "adj.", "l": "C1"}, {"w": "harvest", "p": "n., v.", "l": "C1"}, {"w": "hatred", "p": "n.", "l": "C1"}, {"w": "haunt", "p": "v.", "l": "C1"}, {"w": "hilarious", "p": "adj.", "l": "B2"}, {"w": "hint", "p": "n., v.", "l": "C1"}, {"w": "hip", "p": "n.", "l": "B2"}, {"w": "historian", "p": "n.", "l": "B2"}, {"w": "homeland", "p": "n.", "l": "C1"}, {"w": "homeless", "p": "adj.", "l": "B2"}, {"w": "homicide", "p": "n.", "l": "C1"}, {"w": "honesty", "p": "n.", "l": "B2"}, {"w": "honey", "p": "n.", "l": "B2"}, {"w": "hook", "p": "n., v.", "l": "B2"}, {"w": "hopeful", "p": "adj.", "l": "C1"}, {"w": "hopefully", "p": "adv.", "l": "B2"}, {"w": "horizon", "p": "n.", "l": "C1"}, {"w": "horn", "p": "n.", "l": "C1"}, {"w": "hospitality", "p": "n.", "l": "C1"}, {"w": "hostage", "p": "n.", "l": "C1"}, {"w": "hostile", "p": "adj.", "l": "C1"}, {"w": "hub", "p": "n.", "l": "C1"}, {"w": "hug", "p": "v., n.", "l": "B2"}, {"w": "humanitarian", "p": "adj.", "l": "C1"}, {"w": "humanity", "p": "n.", "l": "C1"}, {"w": "humble", "p": "adj.", "l": "C1"}, {"w": "hunger", "p": "n.", "l": "B2"}, {"w": "hybrid", "p": "adj., n.", "l": "C1"}, {"w": "hydrogen", "p": "n.", "l": "C1"}, {"w": "hypothesis", "p": "n.", "l": "B2"}, {"w": "icon", "p": "n.", "l": "B2"}, {"w": "ID", "p": "n.", "l": "B2"}, {"w": "identical", "p": "adj.", "l": "B2"}, {"w": "identification", "p": "n.", "l": "C1"}, {"w": "ideology", "p": "n.", "l": "C1"}, {"w": "ignorance", "p": "n.", "l": "C1"}, {"w": "illusion", "p": "n.", "l": "B2"}, {"w": "imagery", "p": "n.", "l": "C1"}, {"w": "immense", "p": "adj.", "l": "C1"}, {"w": "immigration", "p": "n.", "l": "B2"}, {"w": "imminent", "p": "adj.", "l": "C1"}, {"w": "immune", "p": "adj.", "l": "B2"}, {"w": "immunity", "p": "n.", "l": "C1"}, {"w": "infer", "p": "v.", "l": "B2"}, {"w": "inflation", "p": "n.", "l": "B2"}, {"w": "inflict", "p": "v.", "l": "C1"}, {"w": "influential", "p": "adj.", "l": "C1"}, {"w": "info", "p": "n.", "l": "B2"}, {"w": "infrastructure", "p": "n.", "l": "B2"}, {"w": "inhabitant", "p": "n.", "l": "B2"}, {"w": "inherent", "p": "adj.", "l": "C1"}, {"w": "inherit", "p": "v.", "l": "B2"}, {"w": "inhibit", "p": "v.", "l": "C1"}, {"w": "initiate", "p": "v.", "l": "C1"}, {"w": "inject", "p": "v.", "l": "C1"}, {"w": "injection", "p": "n.", "l": "C1"}, {"w": "injustice", "p": "n.", "l": "C1"}, {"w": "ink", "p": "n.", "l": "B2"}, {"w": "inmate", "p": "n.", "l": "C1"}, {"w": "innovation", "p": "n.", "l": "B2"}, {"w": "innovative", "p": "adj.", "l": "B2"}, {"w": "input", "p": "n.", "l": "B2"}, {"w": "inquire", "p": "v.", "l": "C1"}, {"w": "insert", "p": "v.", "l": "B2"}, {"w": "insider", "p": "n.", "l": "C1"}, {"w": "inspect", "p": "v.", "l": "C1"}, {"w": "inspection", "p": "n.", "l": "C1"}, {"w": "inspector", "p": "n.", "l": "B2"}, {"w": "inspiration", "p": "n.", "l": "C1"}, {"w": "installation", "p": "n.", "l": "B2"}, {"w": "instant", "p": "adj.", "l": "B2"}, {"w": "instantly", "p": "adv.", "l": "B2"}, {"w": "instinct", "p": "n.", "l": "C1"}, {"w": "institutional", "p": "adj.", "l": "C1"}, {"w": "instruct", "p": "v.", "l": "C1"}, {"w": "instrumental", "p": "adj.", "l": "C1"}, {"w": "insufficient", "p": "adj.", "l": "C1"}, {"w": "insult", "p": "n., v.", "l": "C1"}, {"w": "intact", "p": "adj.", "l": "C1"}, {"w": "intake", "p": "n.", "l": "C1"}, {"w": "ironically", "p": "adv.", "l": "C1"}, {"w": "irony", "p": "n.", "l": "C1"}, {"w": "irrelevant", "p": "adj.", "l": "C1"}, {"w": "isolate", "p": "v.", "l": "B2"}, {"w": "isolated", "p": "adj.", "l": "B2"}, {"w": "isolation", "p": "n.", "l": "C1"}, {"w": "jail", "p": "n., v.", "l": "B2"}, {"w": "jet", "p": "n.", "l": "B2"}, {"w": "joint", "p": "adj., n.", "l": "C1"}, {"w": "journalism", "p": "n.", "l": "B2"}, {"w": "judicial", "p": "adj.", "l": "C1"}, {"w": "jurisdiction", "p": "n.", "l": "C1"}, {"w": "jury", "p": "n.", "l": "B2"}, {"w": "just", "p": "adj.", "l": "C1"}, {"w": "justification", "p": "n.", "l": "C1"}, {"w": "keen", "p": "adj.", "l": "C1"}, {"w": "kidnap", "p": "v.", "l": "C1"}, {"w": "kidney", "p": "n.", "l": "C1"}, {"w": "kindergarten", "p": "n.", "l": "B2"}, {"w": "kingdom", "p": "n.", "l": "C1"}, {"w": "kit", "p": "n.", "l": "B2"}, {"w": "ladder", "p": "n.", "l": "B2"}, {"w": "landing", "p": "n.", "l": "B2"}, {"w": "landlord", "p": "n.", "l": "C1"}, {"w": "landmark", "p": "n.", "l": "C1"}, {"w": "lane", "p": "n.", "l": "B2"}, {"w": "lap", "p": "n.", "l": "C1"}, {"w": "large-scale", "p": "adj.", "l": "C1"}, {"w": "laser", "p": "n.", "l": "C1"}, {"w": "lately", "p": "adv.", "l": "B2"}, {"w": "latter", "p": "adj., n.", "l": "C1"}, {"w": "lawmaker", "p": "n.", "l": "C1"}, {"w": "lawn", "p": "n.", "l": "C1"}, {"w": "lawsuit", "p": "n.", "l": "C1"}, {"w": "layout", "p": "n.", "l": "C1"}, {"w": "leak", "p": "v., n.", "l": "C1"}, {"w": "leap", "p": "v., n.", "l": "C1"}, {"w": "integral", "p": "adj.", "l": "C1"}, {"w": "legacy", "p": "n.", "l": "C1"}, {"w": "integrate", "p": "v.", "l": "B2"}, {"w": "legend", "p": "n.", "l": "B2"}, {"w": "implement", "p": "v.", "l": "B2"}, {"w": "integrated", "p": "adj.", "l": "C1"}, {"w": "legendary", "p": "adj.", "l": "C1"}, {"w": "implementation", "p": "n.", "l": "C1"}, {"w": "integration", "p": "n.", "l": "C1"}, {"w": "legislation", "p": "n.", "l": "C1"}, {"w": "implication", "p": "n.", "l": "B2"}, {"w": "integrity", "p": "n.", "l": "C1"}, {"w": "legislative", "p": "adj.", "l": "C1"}, {"w": "inability", "p": "n.", "l": "C1"}, {"w": "intellectual", "p": "adj.", "l": "B2"}, {"w": "legislature", "p": "n.", "l": "C1"}, {"w": "intensify", "p": "v.", "l": "C1"}, {"w": "legitimate", "p": "adj.", "l": "C1"}, {"w": "intensity", "p": "n.", "l": "C1"}, {"w": "lengthy", "p": "adj.", "l": "C1"}, {"w": "intensive", "p": "adj.", "l": "C1"}, {"w": "lens", "p": "n.", "l": "B2"}, {"w": "intent", "p": "n.", "l": "C1"}, {"w": "lesbian", "p": "adj.", "l": "C1"}, {"w": "interact", "p": "v.", "l": "B2"}, {"w": "lesser", "p": "adj.", "l": "C1"}, {"w": "interaction", "p": "n.", "l": "B2"}, {"w": "lethal", "p": "adj.", "l": "C1"}, {"w": "interactive", "p": "adj.", "l": "C1"}, {"w": "levy", "p": "n., v.", "l": "C1"}, {"w": "inadequate", "p": "adj.", "l": "C1"}, {"w": "inappropriate", "p": "adj.", "l": "C1"}, {"w": "incarcerate", "p": "v.", "l": "C1"}, {"w": "incarceration", "p": "n.", "l": "C1"}, {"w": "incentive", "p": "n.", "l": "B2"}, {"w": "incidence", "p": "n.", "l": "C1"}, {"w": "inclined", "p": "adj.", "l": "C1"}, {"w": "inclusion", "p": "n.", "l": "C1"}, {"w": "inclusive", "p": "adj.", "l": "C1"}, {"w": "incorporate", "p": "v.", "l": "B2"}, {"w": "incorrect", "p": "adj.", "l": "B2"}, {"w": "incur", "p": "v.", "l": "C1"}, {"w": "independence", "p": "n.", "l": "B2"}, {"w": "index", "p": "n.", "l": "B2"}, {"w": "indication", "p": "n.", "l": "B2"}, {"w": "indicator", "p": "n.", "l": "C1"}, {"w": "interface", "p": "n.", "l": "C1"}, {"w": "interfere", "p": "v.", "l": "C1"}, {"w": "interference", "p": "n.", "l": "C1"}, {"w": "interim", "p": "adj.", "l": "C1"}, {"w": "interior", "p": "adj., n.", "l": "C1"}, {"w": "interpretation", "p": "n.", "l": "B2"}, {"w": "intersection", "p": "n.", "l": "C1"}, {"w": "liable", "p": "adj.", "l": "C1"}, {"w": "liberal", "p": "adj., n.", "l": "C1"}, {"w": "liberty", "p": "n.", "l": "C1"}, {"w": "lifelong", "p": "adj.", "l": "C1"}, {"w": "lifetime", "p": "n.", "l": "B2"}, {"w": "lighting", "p": "n.", "l": "B2"}, {"w": "likelihood", "p": "n.", "l": "C1"}, {"w": "interval", "p": "n.", "l": "B2"}, {"w": "likewise", "p": "adv.", "l": "B2"}, {"w": "hazard", "p": "n.", "l": "C1"}, {"w": "intervene", "p": "v.", "l": "C1"}, {"w": "limb", "p": "n.", "l": "C1"}, {"w": "headquarters", "p": "n.", "l": "B2"}, {"w": "heal", "p": "v.", "l": "B2"}, {"w": "indictment", "p": "n.", "l": "C1"}, {"w": "intervention", "p": "n.", "l": "C1"}, {"w": "limitation", "p": "n.", "l": "B2"}, {"w": "indigenous", "p": "adj.", "l": "C1"}, {"w": "intimate", "p": "adj.", "l": "C1"}, {"w": "linear", "p": "adj.", "l": "C1"}, {"w": "healthcare", "p": "n.", "l": "B2"}, {"w": "induce", "p": "v.", "l": "C1"}, {"w": "intriguing", "p": "adj.", "l": "C1"}, {"w": "lineup", "p": "n.", "l": "C1"}, {"w": "indulge", "p": "v.", "l": "C1"}, {"w": "inequality", "p": "n.", "l": "C1"}, {"w": "inevitable", "p": "adj.", "l": "B2"}, {"w": "infamous", "p": "adj.", "l": "C1"}, {"w": "heighten", "p": "v.", "l": "C1"}, {"w": "helmet", "p": "n.", "l": "B2"}, {"w": "hence", "p": "adv.", "l": "B2"}, {"w": "herb", "p": "n.", "l": "B2"}, {"w": "heritage", "p": "n.", "l": "C1"}, {"w": "hidden", "p": "adj.", "l": "B2"}, {"w": "hierarchy", "p": "n.", "l": "C1"}, {"w": "high-profile", "p": "adj.", "l": "C1"}, {"w": "infant", "p": "n.", "l": "C1"}, {"w": "infect", "p": "v.", "l": "C1"}, {"w": "infectious", "p": "adj.", "l": "C1"}, {"w": "invade", "p": "v.", "l": "B2"}, {"w": "linger", "p": "v.", "l": "C1"}, {"w": "invasion", "p": "n.", "l": "B2"}, {"w": "listing", "p": "n.", "l": "C1"}, {"w": "inevitably", "p": "adv.", "l": "B2"}, {"w": "inventory", "p": "n.", "l": "C1"}, {"w": "investigator", "p": "n.", "l": "C1"}, {"w": "investor", "p": "n.", "l": "B2"}, {"w": "liter", "p": "n.", "l": "C1"}, {"w": "literacy", "p": "n.", "l": "C1"}, {"w": "literally", "p": "adv.", "l": "B2"}, {"w": "invisible", "p": "adj.", "l": "C1"}, {"w": "invoke", "p": "v.", "l": "C1"}, {"w": "involvement", "p": "n.", "l": "C1"}, {"w": "litter", "p": "n.", "l": "B2"}, {"w": "liver", "p": "n.", "l": "C1"}, {"w": "literary", "p": "adj.", "l": "B2"}, {"w": "loop", "p": "n.", "l": "C1"}, {"w": "lottery", "p": "n.", "l": "B2"}, {"w": "loyal", "p": "adj.", "l": "B2"}, {"w": "loyalty", "p": "n.", "l": "C1"}, {"w": "lyric", "p": "n.", "l": "B2"}, {"w": "machinery", "p": "n.", "l": "C1"}, {"w": "magical", "p": "adj.", "l": "C1"}, {"w": "magnetic", "p": "adj.", "l": "C1"}, {"w": "magnificent", "p": "adj.", "l": "B2"}, {"w": "magnitude", "p": "n.", "l": "C1"}, {"w": "mainland", "p": "n.", "l": "C1"}, {"w": "miserable", "p": "adj.", "l": "B2"}, {"w": "lobby", "p": "n., v.", "l": "C1"}, {"w": "militia", "p": "n.", "l": "C1"}, {"w": "logic", "p": "n.", "l": "C1"}, {"w": "mill", "p": "n.", "l": "C1"}, {"w": "logo", "p": "n.", "l": "B2"}, {"w": "mindset", "p": "n.", "l": "C1"}, {"w": "long-standing", "p": "adj.", "l": "C1"}, {"w": "miner", "p": "n.", "l": "B2"}, {"w": "longtime", "p": "adj.", "l": "C1"}, {"w": "minimal", "p": "adj.", "l": "C1"}, {"w": "loom", "p": "v.", "l": "C1"}, {"w": "minimize", "p": "v.", "l": "C1"}, {"w": "mining", "p": "n.", "l": "C1"}, {"w": "ministry", "p": "n.", "l": "C1"}, {"w": "minute", "p": "adj.", "l": "C1"}, {"w": "miracle", "p": "n.", "l": "C1"}, {"w": "notably", "p": "adv.", "l": "C1"}, {"w": "notebook", "p": "n.", "l": "B2"}, {"w": "notification", "p": "n.", "l": "C1"}, {"w": "notify", "p": "v.", "l": "C1"}, {"w": "notorious", "p": "adj.", "l": "C1"}, {"w": "novel", "p": "adj.", "l": "C1"}, {"w": "novelist", "p": "n.", "l": "B2"}, {"w": "parental", "p": "adj.", "l": "C1"}, {"w": "parliament", "p": "n.", "l": "C1"}, {"w": "partial", "p": "adj.", "l": "C1"}, {"w": "partially", "p": "adv.", "l": "C1"}, {"w": "participation", "p": "n.", "l": "B2"}, {"w": "partnership", "p": "n.", "l": "B2"}, {"w": "part-time", "p": "adj./adv.", "l": "B2"}, {"w": "passing", "p": "n.", "l": "C1"}, {"w": "passionate", "p": "adj.", "l": "B2"}, {"w": "passive", "p": "adj.", "l": "C1"}, {"w": "password", "p": "n.", "l": "B2"}, {"w": "nowadays", "p": "adv.", "l": "B2"}, {"w": "nursery", "p": "n.", "l": "C1"}, {"w": "nursing", "p": "adj.", "l": "B2"}, {"w": "nutrition", "p": "n.", "l": "B2"}, {"w": "misery", "p": "n.", "l": "C1"}, {"w": "misleading", "p": "adj.", "l": "C1"}, {"w": "obesity", "p": "n.", "l": "B2"}, {"w": "objection", "p": "n.", "l": "C1"}, {"w": "pastor", "p": "n.", "l": "C1"}, {"w": "patch", "p": "n.", "l": "B2"}, {"w": "missile", "p": "n.", "l": "C1"}, {"w": "oblige", "p": "v.", "l": "C1"}, {"w": "patent", "p": "n.", "l": "C1"}, {"w": "mitigate", "p": "v.", "l": "C1"}, {"w": "mob", "p": "n.", "l": "C1"}, {"w": "observer", "p": "n.", "l": "B2"}, {"w": "obsess", "p": "v.", "l": "C1"}, {"w": "pathway", "p": "n.", "l": "C1"}, {"w": "patience", "p": "n.", "l": "B2"}, {"w": "obsession", "p": "n.", "l": "C1"}, {"w": "patrol", "p": "n., v.", "l": "C1"}, {"w": "mainstream", "p": "n., adj.", "l": "C1"}, {"w": "maintenance", "p": "n.", "l": "C1"}, {"w": "obstacle", "p": "n.", "l": "B2"}, {"w": "patron", "p": "n.", "l": "C1"}, {"w": "occasional", "p": "adj.", "l": "C1"}, {"w": "pause", "p": "v., n.", "l": "B2"}, {"w": "peak", "p": "n.", "l": "C1"}, {"w": "makeup", "p": "n.", "l": "B2"}, {"w": "making", "p": "n.", "l": "B2"}, {"w": "mandate", "p": "n.", "l": "C1"}, {"w": "mandatory", "p": "adj.", "l": "C1"}, {"w": "manifest", "p": "v.", "l": "C1"}, {"w": "manipulate", "p": "v.", "l": "C1"}, {"w": "manipulation", "p": "n.", "l": "C1"}, {"w": "manufacture", "p": "v.", "l": "B2"}, {"w": "manufacturing", "p": "n.", "l": "B2"}, {"w": "marathon", "p": "n.", "l": "B2"}, {"w": "march", "p": "n., v.", "l": "C1"}, {"w": "margin", "p": "n.", "l": "B2"}, {"w": "mobile", "p": "adj.", "l": "C1"}, {"w": "mobility", "p": "n.", "l": "C1"}, {"w": "mobilize", "p": "v.", "l": "C1"}, {"w": "mode", "p": "n.", "l": "B2"}, {"w": "moderate", "p": "adj.", "l": "C1"}, {"w": "modest", "p": "adj.", "l": "B2"}, {"w": "modification", "p": "n.", "l": "C1"}, {"w": "module", "p": "n.", "l": "C1"}, {"w": "momentum", "p": "n.", "l": "C1"}, {"w": "monopoly", "p": "n.", "l": "C1"}, {"w": "monster", "p": "n.", "l": "B2"}, {"w": "monthly", "p": "adj.", "l": "B2"}, {"w": "monument", "p": "n.", "l": "B2"}, {"w": "moreover", "p": "adv.", "l": "B2"}, {"w": "mosquito", "p": "n.", "l": "B2"}, {"w": "motivate", "p": "v.", "l": "B2"}, {"w": "occupation", "p": "n.", "l": "B2"}, {"w": "occupy", "p": "v.", "l": "B2"}, {"w": "occurrence", "p": "n.", "l": "C1"}, {"w": "odds", "p": "n.", "l": "C1"}, {"w": "offender", "p": "n.", "l": "B2"}, {"w": "offering", "p": "n.", "l": "C1"}, {"w": "offset", "p": "v.", "l": "C1"}, {"w": "offshore", "p": "adj.", "l": "C1"}, {"w": "ongoing", "p": "adj.", "l": "B2"}, {"w": "openly", "p": "adv.", "l": "B2"}, {"w": "opera", "p": "n.", "l": "B2"}, {"w": "operational", "p": "adj.", "l": "C1"}, {"w": "operator", "p": "n.", "l": "B2"}, {"w": "opt", "p": "v.", "l": "C1"}, {"w": "optical", "p": "adj.", "l": "C1"}, {"w": "optimism", "p": "n.", "l": "C1"}, {"w": "optimistic", "p": "adj.", "l": "B2"}, {"w": "oral", "p": "adj.", "l": "C1"}, {"w": "orchestra", "p": "n.", "l": "B2"}, {"w": "organic", "p": "adj.", "l": "B2"}, {"w": "organizational", "p": "adj.", "l": "C1"}, {"w": "orientation", "p": "n.", "l": "C1"}, {"w": "marginal", "p": "adj.", "l": "C1"}, {"w": "marine", "p": "adj.", "l": "C1"}, {"w": "mortgage", "p": "n.", "l": "B2"}, {"w": "mosque", "p": "n.", "l": "B2"}, {"w": "marker", "p": "n.", "l": "B2"}, {"w": "motion", "p": "n.", "l": "B2"}, {"w": "marketplace", "p": "n.", "l": "C1"}, {"w": "mask", "p": "n.", "l": "C1"}, {"w": "massacre", "p": "n.", "l": "C1"}, {"w": "mate", "p": "n., v.", "l": "B2"}, {"w": "mathematical", "p": "adj.", "l": "C1"}, {"w": "mature", "p": "adj., v.", "l": "C1"}, {"w": "maximize", "p": "v.", "l": "C1"}, {"w": "motivation", "p": "n.", "l": "B2"}, {"w": "motive", "p": "n.", "l": "C1"}, {"w": "moving", "p": "adj.", "l": "B2"}, {"w": "municipal", "p": "adj.", "l": "C1"}, {"w": "mutual", "p": "adj.", "l": "C1"}, {"w": "myth", "p": "n.", "l": "B2"}, {"w": "meaningful", "p": "adj.", "l": "C1"}, {"w": "naked", "p": "adj.", "l": "B2"}, {"w": "originate", "p": "v.", "l": "C1"}, {"w": "meantime", "p": "n.", "l": "C1"}, {"w": "namely", "p": "adv.", "l": "C1"}, {"w": "outbreak", "p": "n.", "l": "C1"}, {"w": "mechanic", "p": "n.", "l": "B2"}, {"w": "nasty", "p": "adj.", "l": "B2"}, {"w": "outfit", "p": "n.", "l": "B2"}, {"w": "mechanical", "p": "adj.", "l": "B2"}, {"w": "nationwide", "p": "adj.", "l": "C1"}, {"w": "outing", "p": "n.", "l": "C1"}, {"w": "mechanism", "p": "n.", "l": "B2"}, {"w": "navigate", "p": "v.", "l": "B2"}, {"w": "outlet", "p": "n.", "l": "C1"}, {"w": "medal", "p": "n.", "l": "B2"}, {"w": "navigation", "p": "n.", "l": "B2"}, {"w": "outlook", "p": "n.", "l": "C1"}, {"w": "medication", "p": "n.", "l": "B2"}, {"w": "nearby", "p": "adj., adv.", "l": "B2"}, {"w": "output", "p": "n.", "l": "B2"}, {"w": "medieval", "p": "adj.", "l": "C1"}, {"w": "necessity", "p": "n.", "l": "B2"}, {"w": "outrage", "p": "n., v.", "l": "C1"}, {"w": "neglect", "p": "v., n.", "l": "C1"}, {"w": "negotiate", "p": "v.", "l": "B2"}, {"w": "meditation", "p": "n.", "l": "C1"}, {"w": "melody", "p": "n.", "l": "C1"}, {"w": "membership", "p": "n.", "l": "B2"}, {"w": "memo", "p": "n.", "l": "C1"}, {"w": "memoir", "p": "n.", "l": "C1"}, {"w": "memorable", "p": "adj.", "l": "B2"}, {"w": "memorial", "p": "n.", "l": "C1"}, {"w": "mentor", "p": "n.", "l": "C1"}, {"w": "merchant", "p": "n.", "l": "C1"}, {"w": "mercy", "p": "n.", "l": "C1"}, {"w": "mere", "p": "adj.", "l": "C1"}, {"w": "merely", "p": "adv.", "l": "C1"}, {"w": "merge", "p": "v.", "l": "C1"}, {"w": "merger", "p": "n.", "l": "C1"}, {"w": "merit", "p": "n.", "l": "C1"}, {"w": "metaphor", "p": "n.", "l": "B2"}, {"w": "methodology", "p": "n.", "l": "C1"}, {"w": "midst", "p": "n.", "l": "C1"}, {"w": "migrant", "p": "n., adj.", "l": "C1"}, {"w": "migration", "p": "n.", "l": "C1"}, {"w": "militant", "p": "n., adj.", "l": "C1"}, {"w": "negotiation", "p": "n.", "l": "B2"}, {"w": "neighboring", "p": "adj.", "l": "C1"}, {"w": "nest", "p": "n.", "l": "C1"}, {"w": "net", "p": "adj.", "l": "C1"}, {"w": "neutral", "p": "adj.", "l": "B2"}, {"w": "nickel", "p": "n.", "l": "B2"}, {"w": "nod", "p": "v.", "l": "C1"}, {"w": "nominate", "p": "v.", "l": "C1"}, {"w": "outsider", "p": "n.", "l": "C1"}, {"w": "outstanding", "p": "adj.", "l": "B2"}, {"w": "overcome", "p": "v.", "l": "B2"}, {"w": "overlook", "p": "v.", "l": "C1"}, {"w": "overly", "p": "adv.", "l": "C1"}, {"w": "overnight", "p": "adv.", "l": "B2"}, {"w": "oversee", "p": "v.", "l": "C1"}, {"w": "peer", "p": "n.", "l": "B2"}, {"w": "penalty", "p": "n.", "l": "B2"}, {"w": "pension", "p": "n.", "l": "C1"}, {"w": "perceive", "p": "v.", "l": "B2"}, {"w": "perception", "p": "n.", "l": "B2"}, {"w": "permanently", "p": "adv.", "l": "B2"}, {"w": "persist", "p": "v.", "l": "C1"}, {"w": "persistent", "p": "adj.", "l": "C1"}, {"w": "personnel", "p": "n.", "l": "C1"}, {"w": "petition", "p": "n.", "l": "C1"}, {"w": "pharmaceutical", "p": "adj., n.", "l": "C1"}, {"w": "pharmacy", "p": "n.", "l": "B2"}, {"w": "philosopher", "p": "n.", "l": "C1"}, {"w": "physician", "p": "n.", "l": "B2"}, {"w": "pickup", "p": "n.", "l": "C1"}, {"w": "pill", "p": "n.", "l": "B2"}, {"w": "pioneer", "p": "n., v.", "l": "C1"}, {"w": "pipeline", "p": "n.", "l": "C1"}, {"w": "pirate", "p": "n.", "l": "C1"}, {"w": "pit", "p": "n.", "l": "C1"}, {"w": "pity", "p": "n.", "l": "B2"}, {"w": "placement", "p": "n.", "l": "B2"}, {"w": "plea", "p": "n.", "l": "C1"}, {"w": "plead", "p": "v.", "l": "C1"}, {"w": "pledge", "p": "v., n.", "l": "C1"}, {"w": "plug", "p": "v., n.", "l": "C1"}, {"w": "plunge", "p": "v.", "l": "C1"}, {"w": "pole", "p": "n.", "l": "C1"}, {"w": "poll", "p": "n.", "l": "C1"}, {"w": "pond", "p": "n.", "l": "C1"}, {"w": "pop", "p": "v.", "l": "C1"}, {"w": "portfolio", "p": "n.", "l": "C1"}, {"w": "portion", "p": "n.", "l": "B2"}, {"w": "portray", "p": "v.", "l": "C1"}, {"w": "postpone", "p": "v.", "l": "C1"}, {"w": "potentially", "p": "adv.", "l": "B2"}, {"w": "practitioner", "p": "n.", "l": "C1"}, {"w": "newly", "p": "adv.", "l": "B2"}, {"w": "newsletter", "p": "n.", "l": "C1"}, {"w": "overtime", "p": "n.", "l": "C1"}, {"w": "overturn", "p": "v.", "l": "C1"}, {"w": "niche", "p": "n.", "l": "C1"}, {"w": "overwhelm", "p": "v.", "l": "C1"}, {"w": "precede", "p": "v.", "l": "B2"}, {"w": "precedent", "p": "n.", "l": "C1"}, {"w": "overwhelming", "p": "adj.", "l": "C1"}, {"w": "precious", "p": "adj.", "l": "B2"}, {"w": "ownership", "p": "n.", "l": "B2"}, {"w": "precise", "p": "adj.", "l": "B2"}, {"w": "oxygen", "p": "n.", "l": "B2"}, {"w": "precisely", "p": "adv.", "l": "B2"}, {"w": "nomination", "p": "n.", "l": "C1"}, {"w": "packet", "p": "n.", "l": "B2"}, {"w": "precision", "p": "n.", "l": "C1"}, {"w": "nominee", "p": "n.", "l": "C1"}, {"w": "pad", "p": "n.", "l": "C1"}, {"w": "predator", "p": "n.", "l": "C1"}, {"w": "nonetheless", "p": "adv.", "l": "C1"}, {"w": "palm", "p": "n.", "l": "B2"}, {"w": "nonprofit", "p": "adj.", "l": "C1"}, {"w": "pandemic", "p": "n., adj.", "l": "B2"}, {"w": "predictable", "p": "adj.", "l": "B2"}, {"w": "panic", "p": "n.", "l": "B2"}, {"w": "predominantly", "p": "adv.", "l": "C1"}, {"w": "parade", "p": "n.", "l": "B2"}, {"w": "preference", "p": "n.", "l": "B2"}, {"w": "parallel", "p": "adj., n.", "l": "B2"}, {"w": "pregnancy", "p": "n.", "l": "C1"}, {"w": "parameter", "p": "n.", "l": "C1"}, {"w": "prejudice", "p": "n.", "l": "C1"}, {"w": "nonsense", "p": "n.", "l": "C1"}, {"w": "noon", "p": "n.", "l": "C1"}, {"w": "norm", "p": "n.", "l": "B2"}, {"w": "notable", "p": "adj.", "l": "C1"}, {"w": "predecessor", "p": "n.", "l": "C1"}, {"w": "remarkable", "p": "adj.", "l": "B2"}, {"w": "remedy", "p": "n.", "l": "C1"}, {"w": "renowned", "p": "adj.", "l": "C1"}, {"w": "rental", "p": "n.", "l": "B2"}, {"w": "preliminary", "p": "adj.", "l": "C1"}, {"w": "purely", "p": "adv.", "l": "C1"}, {"w": "remains", "p": "n.", "l": "C1"}, {"w": "premise", "p": "n.", "l": "C1"}, {"w": "pursuit", "p": "n.", "l": "B2"}, {"w": "premium", "p": "n.", "l": "C1"}, {"w": "puzzle", "p": "n.", "l": "B2"}, {"w": "prescribe", "p": "v.", "l": "C1"}, {"w": "query", "p": "n.", "l": "C1"}, {"w": "reminder", "p": "n.", "l": "C1"}, {"w": "prescription", "p": "n.", "l": "C1"}, {"w": "quest", "p": "n.", "l": "C1"}, {"w": "removal", "p": "n.", "l": "C1"}, {"w": "presently", "p": "adv.", "l": "C1"}, {"w": "questionnaire", "p": "n.", "l": "B2"}, {"w": "render", "p": "v.", "l": "C1"}, {"w": "preservation", "p": "n.", "l": "C1"}, {"w": "quota", "p": "n.", "l": "C1"}, {"w": "renew", "p": "v.", "l": "C1"}, {"w": "preside", "p": "v.", "l": "C1"}, {"w": "racial", "p": "adj.", "l": "B2"}, {"w": "presidency", "p": "n.", "l": "C1"}, {"w": "racism", "p": "n.", "l": "B2"}, {"w": "presidential", "p": "adj.", "l": "B2"}, {"w": "prestigious", "p": "adj.", "l": "C1"}, {"w": "presumably", "p": "adv.", "l": "C1"}, {"w": "racist", "p": "adj., n.", "l": "B2"}, {"w": "radar", "p": "n.", "l": "C1"}, {"w": "radiation", "p": "n.", "l": "B2"}, {"w": "presume", "p": "v.", "l": "C1"}, {"w": "radical", "p": "adj.", "l": "C1"}, {"w": "prevail", "p": "v.", "l": "C1"}, {"w": "rage", "p": "n.", "l": "C1"}, {"w": "prevalence", "p": "n.", "l": "C1"}, {"w": "raid", "p": "n., v.", "l": "C1"}, {"w": "prevention", "p": "n.", "l": "C1"}, {"w": "rail", "p": "n.", "l": "B2"}, {"w": "rally", "p": "n., v.", "l": "C1"}, {"w": "random", "p": "adj.", "l": "B2"}, {"w": "ranking", "p": "n.", "l": "C1"}, {"w": "preview", "p": "n., v.", "l": "B2"}, {"w": "prey", "p": "n.", "l": "C1"}, {"w": "pride", "p": "n.", "l": "B2"}, {"w": "primarily", "p": "adv.", "l": "B2"}, {"w": "principal", "p": "adj.", "l": "B2"}, {"w": "prior", "p": "adj.", "l": "B2"}, {"w": "prioritize", "p": "v.", "l": "C1"}, {"w": "privilege", "p": "n.", "l": "C1"}, {"w": "probability", "p": "n.", "l": "B2"}, {"w": "probable", "p": "adj.", "l": "B2"}, {"w": "probe", "p": "n., v.", "l": "C1"}, {"w": "problematic", "p": "adj.", "l": "C1"}, {"w": "proceed", "p": "v.", "l": "B2"}, {"w": "proceeding", "p": "n.", "l": "C1"}, {"w": "proceeds", "p": "n.", "l": "C1"}, {"w": "processing", "p": "n.", "l": "C1"}, {"w": "processor", "p": "n.", "l": "C1"}, {"w": "proclaim", "p": "v.", "l": "C1"}, {"w": "productive", "p": "adj.", "l": "C1"}, {"w": "productivity", "p": "n.", "l": "C1"}, {"w": "profitable", "p": "adj.", "l": "C1"}, {"w": "profound", "p": "adj.", "l": "C1"}, {"w": "programming", "p": "n.", "l": "B2"}, {"w": "progressive", "p": "adj.", "l": "B2"}, {"w": "prohibit", "p": "v.", "l": "B2"}, {"w": "projection", "p": "n.", "l": "C1"}, {"w": "prominent", "p": "adj.", "l": "C1"}, {"w": "promising", "p": "adj.", "l": "B2"}, {"w": "promotion", "p": "n.", "l": "B2"}, {"w": "prompt", "p": "v.", "l": "B2"}, {"w": "pronounced", "p": "adj.", "l": "C1"}, {"w": "propaganda", "p": "n.", "l": "C1"}, {"w": "proportion", "p": "n.", "l": "B2"}, {"w": "proposition", "p": "n.", "l": "C1"}, {"w": "prosecute", "p": "v.", "l": "C1"}, {"w": "prosecution", "p": "n.", "l": "C1"}, {"w": "prosecutor", "p": "n.", "l": "C1"}, {"w": "prospective", "p": "adj.", "l": "C1"}, {"w": "prosperity", "p": "n.", "l": "C1"}, {"w": "protective", "p": "adj.", "l": "C1"}, {"w": "protein", "p": "n.", "l": "B2"}, {"w": "protester", "p": "n.", "l": "B2"}, {"w": "protocol", "p": "n.", "l": "C1"}, {"w": "province", "p": "n.", "l": "C1"}, {"w": "provincial", "p": "adj.", "l": "C1"}, {"w": "provision", "p": "n.", "l": "C1"}, {"w": "rape", "p": "n., v.", "l": "C1"}, {"w": "rat", "p": "n.", "l": "B2"}, {"w": "rating", "p": "n.", "l": "B2"}, {"w": "ratio", "p": "n.", "l": "C1"}, {"w": "rational", "p": "adj.", "l": "C1"}, {"w": "ray", "p": "n.", "l": "C1"}, {"w": "readily", "p": "adv.", "l": "C1"}, {"w": "realization", "p": "n.", "l": "C1"}, {"w": "realm", "p": "n.", "l": "C1"}, {"w": "rear", "p": "adj., n.", "l": "C1"}, {"w": "reasonably", "p": "adv.", "l": "B2"}, {"w": "reasoning", "p": "n.", "l": "C1"}, {"w": "reassure", "p": "v.", "l": "C1"}, {"w": "rebel", "p": "n.", "l": "C1"}, {"w": "rebellion", "p": "n.", "l": "C1"}, {"w": "rebuild", "p": "v.", "l": "B2"}, {"w": "receiver", "p": "n.", "l": "B2"}, {"w": "recession", "p": "n.", "l": "B2"}, {"w": "recipient", "p": "n.", "l": "C1"}, {"w": "reckon", "p": "v.", "l": "B2"}, {"w": "recognition", "p": "n.", "l": "B2"}, {"w": "reconstruction", "p": "n.", "l": "C1"}, {"w": "recount", "p": "v.", "l": "C1"}, {"w": "recovery", "p": "n.", "l": "B2"}, {"w": "recruit", "p": "v., n.", "l": "B2"}, {"w": "recruitment", "p": "n.", "l": "C1"}, {"w": "referee", "p": "n.", "l": "B2"}, {"w": "referendum", "p": "n.", "l": "C1"}, {"w": "reflection", "p": "n.", "l": "C1"}, {"w": "reform", "p": "n., v.", "l": "C1"}, {"w": "refuge", "p": "n.", "l": "C1"}, {"w": "refugee", "p": "n.", "l": "B2"}, {"w": "refund", "p": "n., v.", "l": "B2"}, {"w": "refusal", "p": "n.", "l": "C1"}, {"w": "regain", "p": "v.", "l": "C1"}, {"w": "regardless", "p": "adv.", "l": "C1"}, {"w": "regime", "p": "n.", "l": "C1"}, {"w": "registration", "p": "n.", "l": "B2"}, {"w": "regulate", "p": "v.", "l": "B2"}, {"w": "regulator", "p": "n.", "l": "C1"}, {"w": "regulatory", "p": "adj.", "l": "C1"}, {"w": "rehabilitation", "p": "n.", "l": "C1"}, {"w": "rejection", "p": "n.", "l": "C1"}, {"w": "provoke", "p": "v.", "l": "C1"}, {"w": "reign", "p": "n., v.", "l": "C1"}, {"w": "reinforce", "p": "v.", "l": "B2"}, {"w": "psychological", "p": "adj.", "l": "B2"}, {"w": "publicity", "p": "n.", "l": "B2"}, {"w": "publishing", "p": "n.", "l": "B2"}, {"w": "pulse", "p": "n.", "l": "C1"}, {"w": "pump", "p": "v., n.", "l": "C1"}, {"w": "punch", "p": "n., v.", "l": "C1"}, {"w": "punk", "p": "n.", "l": "B2"}, {"w": "replacement", "p": "n.", "l": "C1"}, {"w": "reportedly", "p": "adv.", "l": "C1"}, {"w": "reporting", "p": "n.", "l": "B2"}, {"w": "representation", "p": "n.", "l": "C1"}, {"w": "reproduce", "p": "v.", "l": "C1"}, {"w": "republic", "p": "n.", "l": "C1"}, {"w": "resemble", "p": "v.", "l": "C1"}, {"w": "reside", "p": "v.", "l": "C1"}, {"w": "residence", "p": "n.", "l": "C1"}, {"w": "residential", "p": "adj.", "l": "C1"}, {"w": "resign", "p": "v.", "l": "B2"}, {"w": "resignation", "p": "n.", "l": "C1"}, {"w": "resilience", "p": "n.", "l": "C1"}, {"w": "resistance", "p": "n.", "l": "C1"}, {"w": "resolution", "p": "n.", "l": "B2"}, {"w": "respective", "p": "adj.", "l": "C1"}, {"w": "respectively", "p": "adv.", "l": "C1"}, {"w": "restoration", "p": "n.", "l": "C1"}, {"w": "restore", "p": "v.", "l": "B2"}, {"w": "restraint", "p": "n.", "l": "C1"}, {"w": "safeguard", "p": "v., n.", "l": "C1"}, {"w": "sake", "p": "n.", "l": "C1"}, {"w": "sanction", "p": "n.", "l": "C1"}, {"w": "satisfaction", "p": "n.", "l": "B2"}, {"w": "say", "p": "n.", "l": "C1"}, {"w": "scam", "p": "n., v.", "l": "C1"}, {"w": "scandal", "p": "n.", "l": "B2"}, {"w": "scare", "p": "v., n.", "l": "B2"}, {"w": "scattered", "p": "adj.", "l": "C1"}, {"w": "scenario", "p": "n.", "l": "B2"}, {"w": "scholar", "p": "n.", "l": "B2"}, {"w": "scholarship", "p": "n.", "l": "B2"}, {"w": "scope", "p": "n.", "l": "C1"}, {"w": "scrap", "p": "v., n.", "l": "C1"}, {"w": "scratch", "p": "v., n.", "l": "B2"}, {"w": "screening", "p": "n.", "l": "B2"}, {"w": "screw", "p": "v., n.", "l": "C1"}, {"w": "scrutiny", "p": "n.", "l": "C1"}, {"w": "seal", "p": "v., n.", "l": "C1"}, {"w": "seasonal", "p": "adj.", "l": "C1"}, {"w": "secondly", "p": "adv.", "l": "C1"}, {"w": "secular", "p": "adj.", "l": "C1"}, {"w": "seeker", "p": "n.", "l": "B2"}, {"w": "seemingly", "p": "adv.", "l": "C1"}, {"w": "segment", "p": "n.", "l": "C1"}, {"w": "seize", "p": "v.", "l": "C1"}, {"w": "selective", "p": "adj.", "l": "C1"}, {"w": "seminar", "p": "n.", "l": "B2"}, {"w": "sensation", "p": "n.", "l": "C1"}, {"w": "sensitivity", "p": "n.", "l": "C1"}, {"w": "restrict", "p": "v.", "l": "B2"}, {"w": "restriction", "p": "n.", "l": "B2"}, {"w": "sensor", "p": "n.", "l": "B2"}, {"w": "resume", "p": "v.", "l": "C1"}, {"w": "sentiment", "p": "n.", "l": "C1"}, {"w": "résumé", "p": "n.", "l": "B2"}, {"w": "retail", "p": "n.", "l": "B2"}, {"w": "retirement", "p": "n.", "l": "B2"}, {"w": "retreat", "p": "n., v.", "l": "C1"}, {"w": "retrieve", "p": "v.", "l": "C1"}, {"w": "revelation", "p": "n.", "l": "C1"}, {"w": "revenge", "p": "n.", "l": "C1"}, {"w": "revenue", "p": "n.", "l": "B2"}, {"w": "reverse", "p": "v., n., adj.", "l": "C1"}, {"w": "revision", "p": "n.", "l": "B2"}, {"w": "revival", "p": "n.", "l": "C1"}, {"w": "revive", "p": "v.", "l": "C1"}, {"w": "revolutionary", "p": "adj.", "l": "C1"}, {"w": "rhetoric", "p": "n.", "l": "C1"}, {"w": "ridiculous", "p": "adj.", "l": "B2"}, {"w": "rifle", "p": "n.", "l": "C1"}, {"w": "riot", "p": "n.", "l": "C1"}, {"w": "rip", "p": "v.", "l": "C1"}, {"w": "risky", "p": "adj.", "l": "B2"}, {"w": "ritual", "p": "n.", "l": "C1"}, {"w": "rival", "p": "n., adj.", "l": "B2"}, {"w": "rob", "p": "v.", "l": "B2"}, {"w": "robbery", "p": "n.", "l": "B2"}, {"w": "robust", "p": "adj.", "l": "C1"}, {"w": "rock", "p": "v.", "l": "C1"}, {"w": "rocket", "p": "n.", "l": "B2"}, {"w": "romance", "p": "n.", "l": "B2"}, {"w": "rookie", "p": "n.", "l": "C1"}, {"w": "rose", "p": "n.", "l": "B2"}, {"w": "roster", "p": "n.", "l": "C1"}, {"w": "separation", "p": "n.", "l": "C1"}, {"w": "sequel", "p": "n.", "l": "C1"}, {"w": "serial", "p": "adj.", "l": "C1"}, {"w": "settlement", "p": "n.", "l": "C1"}, {"w": "settler", "p": "n.", "l": "B2"}, {"w": "setup", "p": "n.", "l": "C1"}, {"w": "severely", "p": "adv.", "l": "B2"}, {"w": "sexuality", "p": "n.", "l": "C1"}, {"w": "sexy", "p": "adj.", "l": "B2"}, {"w": "shaped", "p": "adj.", "l": "B2"}, {"w": "shareholder", "p": "n.", "l": "C1"}, {"w": "shatter", "p": "v.", "l": "C1"}, {"w": "shed", "p": "v.", "l": "C1"}, {"w": "sheer", "p": "adj.", "l": "C1"}, {"w": "shipping", "p": "n.", "l": "C1"}, {"w": "shocking", "p": "adj.", "l": "B2"}, {"w": "shoot", "p": "n.", "l": "C1"}, {"w": "shore", "p": "n.", "l": "B2"}, {"w": "shortage", "p": "n.", "l": "B2"}, {"w": "shortly", "p": "adv.", "l": "B2"}, {"w": "short-term", "p": "adj.", "l": "B2"}, {"w": "shrink", "p": "v.", "l": "C1"}, {"w": "sibling", "p": "n.", "l": "B2"}, {"w": "sidewalk", "p": "n.", "l": "B2"}, {"w": "sigh", "p": "v., n.", "l": "C1"}, {"w": "signature", "p": "n.", "l": "B2"}, {"w": "significance", "p": "n.", "l": "B2"}, {"w": "simulation", "p": "n.", "l": "C1"}, {"w": "simultaneously", "p": "adv.", "l": "C1"}, {"w": "sin", "p": "n.", "l": "C1"}, {"w": "situated", "p": "adj.", "l": "C1"}, {"w": "skeptical", "p": "adj.", "l": "C1"}, {"w": "rotate", "p": "v.", "l": "C1"}, {"w": "rotation", "p": "n.", "l": "C1"}, {"w": "relevance", "p": "n.", "l": "C1"}, {"w": "roughly", "p": "adv.", "l": "B2"}, {"w": "sketch", "p": "n.", "l": "C1"}, {"w": "reliability", "p": "n.", "l": "C1"}, {"w": "ruin", "p": "v., n.", "l": "B2"}, {"w": "skilled", "p": "adj.", "l": "B2"}, {"w": "relieve", "p": "v.", "l": "B2"}, {"w": "ruling", "p": "n.", "l": "C1"}, {"w": "skip", "p": "v.", "l": "C1"}, {"w": "relieved", "p": "adj.", "l": "B2"}, {"w": "rumor", "p": "n.", "l": "C1"}, {"w": "skull", "p": "n.", "l": "B2"}, {"w": "reluctant", "p": "adj.", "l": "C1"}, {"w": "remainder", "p": "n.", "l": "C1"}, {"w": "sacred", "p": "adj.", "l": "C1"}, {"w": "sacrifice", "p": "n., v.", "l": "C1"}, {"w": "slam", "p": "v.", "l": "C1"}, {"w": "slap", "p": "v.", "l": "C1"}, {"w": "slash", "p": "v.", "l": "C1"}, {"w": "slavery", "p": "n.", "l": "C1"}, {"w": "slogan", "p": "n.", "l": "B2"}, {"w": "slot", "p": "n.", "l": "C1"}, {"w": "smash", "p": "v.", "l": "C1"}, {"w": "snap", "p": "v.", "l": "C1"}, {"w": "soak", "p": "v.", "l": "C1"}, {"w": "soar", "p": "v.", "l": "C1"}, {"w": "so-called", "p": "adj.", "l": "B2"}, {"w": "socialist", "p": "adj.", "l": "C1"}, {"w": "sole", "p": "adj.", "l": "C1"}, {"w": "solely", "p": "adv.", "l": "C1"}, {"w": "solidarity", "p": "n.", "l": "C1"}, {"w": "solo", "p": "adj., n.", "l": "C1"}, {"w": "somehow", "p": "adv.", "l": "B2"}, {"w": "sometime", "p": "adv.", "l": "B2"}, {"w": "sophisticated", "p": "adj.", "l": "B2"}, {"w": "sophomore", "p": "n.", "l": "C1"}, {"w": "sound", "p": "adj.", "l": "C1"}, {"w": "sovereignty", "p": "n.", "l": "C1"}, {"w": "span", "p": "v., n.", "l": "C1"}, {"w": "spare", "p": "adj.", "l": "B2"}, {"w": "spark", "p": "v.", "l": "C1"}, {"w": "straightforward", "p": "adj.", "l": "C1"}, {"w": "strain", "p": "n.", "l": "C1"}, {"w": "strategic", "p": "adj.", "l": "C1"}, {"w": "streaming", "p": "n.", "l": "C1"}, {"w": "strengthen", "p": "v.", "l": "B2"}, {"w": "strictly", "p": "adv.", "l": "B2"}, {"w": "striking", "p": "adj.", "l": "B2"}, {"w": "strip", "p": "n.", "l": "C1"}, {"w": "strive", "p": "v.", "l": "C1"}, {"w": "stroke", "p": "n.", "l": "B2"}, {"w": "structural", "p": "adj.", "l": "C1"}, {"w": "stumble", "p": "v.", "l": "C1"}, {"w": "stun", "p": "v.", "l": "C1"}, {"w": "stunning", "p": "adj.", "l": "B2"}, {"w": "submission", "p": "n.", "l": "C1"}, {"w": "subscribe", "p": "v.", "l": "C1"}, {"w": "subscriber", "p": "n.", "l": "C1"}, {"w": "subscription", "p": "n.", "l": "C1"}, {"w": "subsequent", "p": "adj.", "l": "B2"}, {"w": "subsequently", "p": "adv.", "l": "B2"}, {"w": "subsidy", "p": "n.", "l": "C1"}, {"w": "substantial", "p": "adj.", "l": "C1"}, {"w": "substantially", "p": "adv.", "l": "C1"}, {"w": "substitute", "p": "n., v.", "l": "C1"}, {"w": "symbolic", "p": "adj.", "l": "C1"}, {"w": "sympathetic", "p": "adj.", "l": "B2"}, {"w": "syndrome", "p": "n.", "l": "C1"}, {"w": "systematic", "p": "adj.", "l": "C1"}, {"w": "tackle", "p": "v.", "l": "B2"}, {"w": "tactic", "p": "n.", "l": "C1"}, {"w": "tactical", "p": "adj.", "l": "C1"}, {"w": "tag", "p": "n., v.", "l": "B2"}, {"w": "tap", "p": "v., n.", "l": "B2"}, {"w": "tattoo", "p": "n., v.", "l": "B2"}, {"w": "taxpayer", "p": "n.", "l": "C1"}, {"w": "tease", "p": "v.", "l": "B2"}, {"w": "technological", "p": "adj.", "l": "B2"}, {"w": "teen", "p": "n., adj.", "l": "B2"}, {"w": "temple", "p": "n.", "l": "B2"}, {"w": "temporarily", "p": "adv.", "l": "B2"}, {"w": "tempt", "p": "v.", "l": "C1"}, {"w": "tenant", "p": "n.", "l": "C1"}, {"w": "tendency", "p": "n.", "l": "B2"}, {"w": "tension", "p": "n.", "l": "B2"}, {"w": "tenure", "p": "n.", "l": "C1"}, {"w": "terminal", "p": "n.", "l": "B2"}, {"w": "terminate", "p": "v.", "l": "C1"}, {"w": "terms", "p": "n.", "l": "B2"}, {"w": "terrain", "p": "n.", "l": "C1"}, {"w": "terribly", "p": "adv.", "l": "B2"}, {"w": "terrific", "p": "adj.", "l": "C1"}, {"w": "trademark", "p": "n.", "l": "C1"}, {"w": "trading", "p": "n.", "l": "B2"}, {"w": "trafficking", "p": "n.", "l": "C1"}, {"w": "tragedy", "p": "n.", "l": "B2"}, {"w": "tragic", "p": "adj.", "l": "B2"}, {"w": "trail", "p": "n., v.", "l": "C1"}, {"w": "trailer", "p": "n.", "l": "C1"}, {"w": "trait", "p": "n.", "l": "B2"}, {"w": "trans", "p": "adj.", "l": "C1"}, {"w": "transaction", "p": "n.", "l": "C1"}, {"w": "transcript", "p": "n.", "l": "C1"}, {"w": "transformation", "p": "n.", "l": "C1"}, {"w": "transit", "p": "n.", "l": "C1"}, {"w": "transmission", "p": "n.", "l": "C1"}, {"w": "transmit", "p": "v.", "l": "B2"}, {"w": "transparency", "p": "n.", "l": "C1"}, {"w": "transparent", "p": "adj.", "l": "C1"}, {"w": "trap", "p": "v., n.", "l": "B2"}, {"w": "trauma", "p": "n.", "l": "C1"}, {"w": "treasure", "p": "n.", "l": "B2"}, {"w": "treaty", "p": "n.", "l": "C1"}, {"w": "tremendous", "p": "adj.", "l": "C1"}, {"w": "tribal", "p": "adj.", "l": "C1"}, {"w": "tribe", "p": "n.", "l": "B2"}, {"w": "tribute", "p": "n.", "l": "C1"}, {"w": "trigger", "p": "v.", "l": "B2"}, {"w": "trillion", "p": "number", "l": "B2"}, {"w": "triumph", "p": "n.", "l": "C1"}, {"w": "troop", "p": "n.", "l": "B2"}, {"w": "trophy", "p": "n.", "l": "C1"}, {"w": "specialize", "p": "v.", "l": "B1"}, {"w": "specialized", "p": "adj.", "l": "C1"}, {"w": "specification", "p": "n.", "l": "C1"}, {"w": "specify", "p": "v.", "l": "B2"}, {"w": "substitution", "p": "n.", "l": "C1"}, {"w": "specimen", "p": "n.", "l": "C1"}, {"w": "subtle", "p": "adj.", "l": "C1"}, {"w": "terrify", "p": "v.", "l": "B2"}, {"w": "trio", "p": "n.", "l": "C1"}, {"w": "spectacle", "p": "n.", "l": "C1"}, {"w": "suburb", "p": "n.", "l": "B2"}, {"w": "territory", "p": "n.", "l": "B2"}, {"w": "spectacular", "p": "adj.", "l": "B2"}, {"w": "suburban", "p": "adj.", "l": "C1"}, {"w": "terror", "p": "n.", "l": "B2"}, {"w": "spectator", "p": "n.", "l": "B2"}, {"w": "succession", "p": "n.", "l": "C1"}, {"w": "terrorism", "p": "n.", "l": "B2"}, {"w": "spectrum", "p": "n.", "l": "C1"}, {"w": "successive", "p": "adj.", "l": "C1"}, {"w": "terrorist", "p": "n.", "l": "B2"}, {"w": "speculate", "p": "v.", "l": "B2"}, {"w": "successor", "p": "n.", "l": "C1"}, {"w": "testify", "p": "v.", "l": "C1"}, {"w": "speculation", "p": "n.", "l": "B2"}, {"w": "suck", "p": "v.", "l": "C1"}, {"w": "spell", "p": "n.", "l": "C1"}, {"w": "sue", "p": "v.", "l": "C1"}, {"w": "testimony", "p": "n.", "l": "C1"}, {"w": "testing", "p": "n.", "l": "B2"}, {"w": "sphere", "p": "n.", "l": "C1"}, {"w": "suffering", "p": "n.", "l": "B2"}, {"w": "textbook", "p": "n.", "l": "B2"}, {"w": "tumor", "p": "n.", "l": "C1"}, {"w": "spice", "p": "n.", "l": "B2"}, {"w": "sufficient", "p": "adj.", "l": "B2"}, {"w": "texture", "p": "n.", "l": "C1"}, {"w": "turnout", "p": "n.", "l": "C1"}, {"w": "suicide", "p": "n.", "l": "C1"}, {"w": "thankfully", "p": "adv.", "l": "C1"}, {"w": "theft", "p": "n.", "l": "B2"}, {"w": "turnover", "p": "n.", "l": "C1"}, {"w": "twist", "p": "v., n.", "l": "C1"}, {"w": "troubled", "p": "adj.", "l": "C1"}, {"w": "trustee", "p": "n.", "l": "C1"}, {"w": "tsunami", "p": "n.", "l": "B2"}, {"w": "tuition", "p": "n.", "l": "C1"}, {"w": "spill", "p": "v.", "l": "B2"}, {"w": "spin", "p": "v., n.", "l": "C1"}, {"w": "spine", "p": "n.", "l": "C1"}, {"w": "spite", "p": "n.", "l": "B2"}, {"w": "spoil", "p": "v.", "l": "B2"}, {"w": "spokesman", "p": "n.", "l": "B2"}, {"w": "spokesperson", "p": "n.", "l": "B2"}, {"w": "spokeswoman", "p": "n.", "l": "B2"}, {"w": "sponsorship", "p": "n.", "l": "B2"}, {"w": "spotlight", "p": "n.", "l": "C1"}, {"w": "spouse", "p": "n.", "l": "C1"}, {"w": "spray", "p": "n., v.", "l": "C1"}, {"w": "spy", "p": "n., v.", "l": "C1"}, {"w": "squad", "p": "n.", "l": "C1"}, {"w": "suite", "p": "n.", "l": "C1"}, {"w": "summit", "p": "n.", "l": "C1"}, {"w": "super", "p": "adj.", "l": "B2"}, {"w": "superb", "p": "adj.", "l": "C1"}, {"w": "superintendent", "p": "n.", "l": "C1"}, {"w": "superior", "p": "adj.", "l": "C1"}, {"w": "supervise", "p": "v.", "l": "C1"}, {"w": "supervision", "p": "n.", "l": "C1"}, {"w": "supervisor", "p": "n.", "l": "C1"}, {"w": "supplement", "p": "n., v.", "l": "C1"}, {"w": "supportive", "p": "adj.", "l": "C1"}, {"w": "supposedly", "p": "adv.", "l": "C1"}, {"w": "suppress", "p": "v.", "l": "C1"}, {"w": "theoretical", "p": "adj.", "l": "C1"}, {"w": "therapist", "p": "n.", "l": "B2"}, {"w": "thereafter", "p": "adv.", "l": "C1"}, {"w": "thereby", "p": "adv.", "l": "C1"}, {"w": "thesis", "p": "n.", "l": "B2"}, {"w": "thorough", "p": "adj.", "l": "B2"}, {"w": "thoroughly", "p": "adv.", "l": "B2"}, {"w": "thoughtful", "p": "adj.", "l": "C1"}, {"w": "thread", "p": "n.", "l": "C1"}, {"w": "threshold", "p": "n.", "l": "C1"}, {"w": "thrilled", "p": "adj.", "l": "C1"}, {"w": "ultimate", "p": "adj.", "l": "B2"}, {"w": "unacceptable", "p": "adj.", "l": "B2"}, {"w": "uncertainty", "p": "n.", "l": "B2"}, {"w": "unconstitutional", "p": "adj.", "l": "C1"}, {"w": "undergo", "p": "v.", "l": "B2"}, {"w": "underlying", "p": "adj.", "l": "C1"}, {"w": "undermine", "p": "v.", "l": "C1"}, {"w": "undertake", "p": "v.", "l": "B2"}, {"w": "undoubtedly", "p": "adv.", "l": "C1"}, {"w": "unfold", "p": "v.", "l": "B2"}, {"w": "unfortunate", "p": "adj.", "l": "B2"}, {"w": "thrive", "p": "v.", "l": "C1"}, {"w": "unify", "p": "v.", "l": "C1"}, {"w": "squeeze", "p": "v.", "l": "C1"}, {"w": "stab", "p": "v.", "l": "C1"}, {"w": "surge", "p": "n., v.", "l": "C1"}, {"w": "surgeon", "p": "n.", "l": "B2"}, {"w": "thumb", "p": "n.", "l": "B2"}, {"w": "unite", "p": "v.", "l": "B2"}, {"w": "tide", "p": "n.", "l": "C1"}, {"w": "unity", "p": "n.", "l": "B2"}, {"w": "stability", "p": "n.", "l": "C1"}, {"w": "surgical", "p": "adj.", "l": "C1"}, {"w": "tighten", "p": "v.", "l": "C1"}, {"w": "universal", "p": "adj.", "l": "B2"}, {"w": "stabilize", "p": "v.", "l": "C1"}, {"w": "surpass", "p": "v.", "l": "C1"}, {"w": "timber", "p": "n.", "l": "C1"}, {"w": "unprecedented", "p": "adj.", "l": "C1"}, {"w": "stake", "p": "n.", "l": "C1"}, {"w": "surplus", "p": "n.", "l": "C1"}, {"w": "timely", "p": "adj.", "l": "C1"}, {"w": "unveil", "p": "v.", "l": "C1"}, {"w": "stall", "p": "n.", "l": "B2"}, {"w": "surrender", "p": "v.", "l": "C1"}, {"w": "stance", "p": "n.", "l": "B2"}, {"w": "surveillance", "p": "n.", "l": "C1"}, {"w": "stark", "p": "adj.", "l": "C1"}, {"w": "survival", "p": "n.", "l": "B2"}, {"w": "timeline", "p": "n.", "l": "B2"}, {"w": "timing", "p": "n.", "l": "B2"}, {"w": "tissue", "p": "n.", "l": "B2"}, {"w": "upcoming", "p": "adj.", "l": "C1"}, {"w": "upgrade", "p": "v., n.", "l": "C1"}, {"w": "uphold", "p": "v.", "l": "C1"}, {"w": "start-up", "p": "n., adj.", "l": "C1"}, {"w": "survivor", "p": "n.", "l": "B2"}, {"w": "tobacco", "p": "n.", "l": "C1"}, {"w": "suspend", "p": "v.", "l": "B2"}, {"w": "statistical", "p": "adj.", "l": "C1"}, {"w": "steadily", "p": "adv.", "l": "B2"}, {"w": "steam", "p": "n.", "l": "B2"}, {"w": "steer", "p": "v.", "l": "C1"}, {"w": "stem", "p": "n., v.", "l": "C1"}, {"w": "stereotype", "p": "n.", "l": "C1"}, {"w": "stimulate", "p": "v.", "l": "B2"}, {"w": "stimulus", "p": "n.", "l": "C1"}, {"w": "stir", "p": "v.", "l": "C1"}, {"w": "storage", "p": "n.", "l": "C1"}, {"w": "suspension", "p": "n.", "l": "C1"}, {"w": "suspicion", "p": "n.", "l": "C1"}, {"w": "suspicious", "p": "adj.", "l": "C1"}, {"w": "sustain", "p": "v.", "l": "C1"}, {"w": "sustainability", "p": "n.", "l": "C1"}, {"w": "sustainable", "p": "adj.", "l": "B2"}, {"w": "swallow", "p": "v.", "l": "B2"}, {"w": "swing", "p": "v., n.", "l": "C1"}, {"w": "sword", "p": "n.", "l": "C1"}, {"w": "tolerance", "p": "n.", "l": "C1"}, {"w": "tolerate", "p": "v.", "l": "C1"}, {"w": "toll", "p": "n.", "l": "C1"}, {"w": "top", "p": "v.", "l": "C1"}, {"w": "torture", "p": "n., v.", "l": "C1"}, {"w": "toss", "p": "v.", "l": "C1"}, {"w": "total", "p": "v.", "l": "C1"}, {"w": "tournament", "p": "n.", "l": "B2"}, {"w": "toxic", "p": "adj.", "l": "C1"}, {"w": "trace", "p": "v.", "l": "B2"}, {"w": "urgent", "p": "adj.", "l": "C1"}, {"w": "usage", "p": "n.", "l": "B2"}, {"w": "useless", "p": "adj.", "l": "B2"}, {"w": "utility", "p": "n.", "l": "C1"}, {"w": "utilize", "p": "v.", "l": "C1"}, {"w": "utterly", "p": "adv.", "l": "C1"}, {"w": "vaccinate", "p": "v.", "l": "B2"}, {"w": "vaccination", "p": "n.", "l": "B2"}, {"w": "vacuum", "p": "n.", "l": "C1"}, {"w": "vague", "p": "adj.", "l": "C1"}, {"w": "valid", "p": "adj.", "l": "B2"}, {"w": "vanish", "p": "v.", "l": "C1"}, {"w": "villain", "p": "n.", "l": "B2"}, {"w": "weaken", "p": "v.", "l": "C1"}, {"w": "wipe", "p": "v.", "l": "C1"}, {"w": "variable", "p": "n., adj.", "l": "C1"}, {"w": "violate", "p": "v.", "l": "C1"}, {"w": "weave", "p": "v.", "l": "C1"}, {"w": "wisdom", "p": "n.", "l": "B2"}, {"w": "variation", "p": "n.", "l": "B2"}, {"w": "violation", "p": "n.", "l": "C1"}, {"w": "weed", "p": "n.", "l": "C1"}, {"w": "wit", "p": "n.", "l": "C1"}, {"w": "varied", "p": "adj.", "l": "C1"}, {"w": "viral", "p": "adj.", "l": "C1"}, {"w": "weekly", "p": "adj.", "l": "B2"}, {"w": "withdraw", "p": "v.", "l": "B2"}, {"w": "vegan", "p": "n., adj.", "l": "C1"}, {"w": "vein", "p": "n.", "l": "C1"}, {"w": "virtue", "p": "n.", "l": "C1"}, {"w": "visa", "p": "n.", "l": "B2"}, {"w": "weird", "p": "adj.", "l": "B2"}, {"w": "welfare", "p": "n.", "l": "B2"}, {"w": "withdrawal", "p": "n.", "l": "C1"}, {"w": "wolf", "p": "n.", "l": "B2"}, {"w": "venture", "p": "n., v.", "l": "C1"}, {"w": "visible", "p": "adj.", "l": "B2"}, {"w": "well", "p": "n.", "l": "C1"}, {"w": "workforce", "p": "n.", "l": "B2"}, {"w": "verbal", "p": "adj.", "l": "C1"}, {"w": "vocal", "p": "adj.", "l": "C1"}, {"w": "whatsoever", "p": "adv.", "l": "C1"}, {"w": "workout", "p": "n.", "l": "C1"}, {"w": "verdict", "p": "n.", "l": "C1"}, {"w": "voluntary", "p": "adj.", "l": "B2"}, {"w": "wheat", "p": "n.", "l": "B2"}, {"w": "verify", "p": "v.", "l": "C1"}, {"w": "voting", "p": "n.", "l": "B2"}, {"w": "whereby", "p": "adv.", "l": "C1"}, {"w": "workplace", "p": "n.", "l": "B2"}, {"w": "workshop", "p": "n.", "l": "B2"}, {"w": "verse", "p": "n.", "l": "C1"}, {"w": "vow", "p": "v.", "l": "C1"}, {"w": "whip", "p": "v.", "l": "C1"}, {"w": "worm", "p": "n.", "l": "B2"}, {"w": "versus", "p": "conj.", "l": "C1"}, {"w": "vulnerability", "p": "n.", "l": "C1"}, {"w": "whisper", "p": "v., n.", "l": "B2"}, {"w": "worship", "p": "n., v.", "l": "C1"}, {"w": "vertical", "p": "adj.", "l": "B2"}, {"w": "vessel", "p": "n.", "l": "C1"}, {"w": "veteran", "p": "n.", "l": "C1"}, {"w": "viable", "p": "adj.", "l": "C1"}, {"w": "vulnerable", "p": "adj.", "l": "C1"}, {"w": "wander", "p": "v.", "l": "B2"}, {"w": "ward", "p": "n.", "l": "C1"}, {"w": "warehouse", "p": "n.", "l": "C1"}, {"w": "whoever", "p": "pron.", "l": "B2"}, {"w": "wholly", "p": "adv.", "l": "C1"}, {"w": "widen", "p": "v.", "l": "C1"}, {"w": "widespread", "p": "adj.", "l": "B2"}, {"w": "worthwhile", "p": "adj.", "l": "C1"}, {"w": "worthy", "p": "adj.", "l": "C1"}, {"w": "wrist", "p": "n.", "l": "B2"}, {"w": "yell", "p": "v.", "l": "C1"}, {"w": "vibrant", "p": "adj.", "l": "C1"}, {"w": "warfare", "p": "n.", "l": "C1"}, {"w": "widow", "p": "n.", "l": "C1"}, {"w": "yield", "p": "n., v.", "l": "C1"}, {"w": "vice", "p": "n.", "l": "C1"}, {"w": "warming", "p": "n.", "l": "B2"}, {"w": "width", "p": "n.", "l": "C1"}, {"w": "vicious", "p": "adj.", "l": "C1"}, {"w": "warrant", "p": "n., v.", "l": "C1"}, {"w": "wildfire", "p": "n.", "l": "C1"}, {"w": "viewpoint", "p": "n.", "l": "B2"}, {"w": "warrior", "p": "n.", "l": "C1"}, {"w": "willingness", "p": "n.", "l": "C1"}];
 
-    // Generate 50 structured days (5 words per day cycling cleanly across the list)
+    const POS_HINTS = {
+      "n.": "Noun — a person, place, thing, or concept.",
+      "v.": "Verb — an action, occurrence, or state of being.",
+      "adj.": "Adjective — a word that describes a noun.",
+      "adv.": "Adverb — a word that modifies a verb, adjective, or clause.",
+      "prep.": "Preposition — shows relationship in time, space, or direction.",
+      "conj.": "Conjunction — connects clauses, phrases, or words.",
+      "pron.": "Pronoun — replaces a noun or noun phrase."
+    };
+
+    function getMeaning(entry) {
+      const firstPos = (entry.p || "").split(/[,\s/]+/)[0];
+      const base = POS_HINTS[firstPos] || "Advanced core English vocabulary item.";
+      return `${base} (Oxford 5000 ${entry.l}, ${entry.p})`;
+    }
+
     const DAYS_DATA = Array.from({ length: 50 }, (_, d) => {
-      const start = (d * 3) % CORE_WORDS.length;
-      const words = [];
-      for (let i = 0; i < 5; i++) {
-        words.push(CORE_WORDS[(start + i) % CORE_WORDS.length]);
-      }
-      return { day: d + 1, words };
+      const chunkSize = Math.ceil(ALL_WORDS.length / 50);
+      const start = d * chunkSize;
+      const words = ALL_WORDS.slice(start, start + chunkSize);
+      return { day: d + 1, words: words.length ? words : [ALL_WORDS[ALL_WORDS.length - 1]] };
     });
 
-    // State
     let currentUser = "";
     let userState = { completedDays: [], reviewed: {}, spellingRight: 0, spellingWrong: 0, missedWords: [] };
     let activeDay = 1;
@@ -666,9 +265,14 @@
     const activeDayTitle = document.getElementById("activeDayTitle");
     const markDayBtn = document.getElementById("markDayBtn");
     const studyContent = document.getElementById("studyContent");
+    const dayWordList = document.getElementById("dayWordList");
+
+    document.getElementById("statTotalPool").textContent = `of ${ALL_WORDS.length} total PDF words`;
+    document.getElementById("subtitleCount").textContent =
+      `Complete 50-day plan (${ALL_WORDS.length} words from American Oxford 5000 PDF • B2–C1)`;
 
     function getStorageKey(name) {
-      return "oxford5000_profile_" + name.trim().toLowerCase().replace(/\s+/g, "_");
+      return "oxford5000_complete_" + name.trim().toLowerCase().replace(/\s+/g, "_");
     }
 
     function loadUser(name) {
@@ -690,9 +294,7 @@
 
     nameForm.addEventListener("submit", (e) => {
       e.preventDefault();
-      if (userNameInput.value.trim()) {
-        loadUser(userNameInput.value.trim());
-      }
+      if (userNameInput.value.trim()) loadUser(userNameInput.value.trim());
     });
 
     switchUserBtn.addEventListener("click", () => {
@@ -712,27 +314,23 @@
 
     function updateStats() {
       const done = userState.completedDays.length;
-      const pct = Math.round((done / 50) * 100);
-      document.getElementById("statMastery").textContent = pct + "%";
+      document.getElementById("statMastery").textContent = Math.round((done / 50) * 100) + "%";
       document.getElementById("statDaysDone").textContent = `${done} / 50 days completed`;
       document.getElementById("statWords").textContent = Object.keys(userState.reviewed).length;
-
-      const totalAttempts = userState.spellingRight + userState.spellingWrong;
-      document.getElementById("statAccuracy").textContent = totalAttempts
-        ? Math.round((userState.spellingRight / totalAttempts) * 100) + "%"
+      const total = userState.spellingRight + userState.spellingWrong;
+      document.getElementById("statAccuracy").textContent = total
+        ? Math.round((userState.spellingRight / total) * 100) + "%"
         : "—";
       document.getElementById("statMistakes").textContent = `${userState.spellingWrong} spelling mistakes logged`;
 
-      const suggestionEl = document.getElementById("suggestionBody");
+      const s = document.getElementById("suggestionBody");
       if (userState.missedWords.length > 0) {
-        const lastMissed = userState.missedWords[userState.missedWords.length - 1];
-        suggestionEl.textContent = `You recently missed "${lastMissed}". Try the Spelling Trainer again and say the letters aloud before typing.`;
+        const last = userState.missedWords[userState.missedWords.length - 1];
+        s.textContent = `Focus on "${last}" in the Spelling Trainer and say it aloud in US English.`;
       } else if (done >= 50) {
-        suggestionEl.textContent = `Congratulations ${currentUser}! You completed all 50 days. Revisit any day to keep your vocabulary sharp.`;
-      } else if (done > 0) {
-        suggestionEl.textContent = `Great momentum, ${currentUser}! You have completed ${done} day(s). Stay consistent with Day ${activeDay} to build your streak.`;
+        s.textContent = `Amazing job, ${currentUser}! You finished all ${ALL_WORDS.length} words across 50 days.`;
       } else {
-        suggestionEl.textContent = `Welcome ${currentUser}! Start with Day 1 Flashcards, listen to the US audio, then test yourself in the Spelling Trainer.`;
+        s.textContent = `Keep going, ${currentUser}! Day ${activeDay} includes ${DAYS_DATA[activeDay - 1].words.length} words from the PDF.`;
       }
     }
 
@@ -778,148 +376,146 @@
 
     function buildSpellingDiff(typed, target) {
       let html = "";
-      const maxLen = Math.max(typed.length, target.length);
-      for (let i = 0; i < maxLen; i++) {
-        const cTyped = typed[i] || "";
-        const cTarget = target[i] || "";
-        if (cTyped.toLowerCase() === cTarget.toLowerCase()) {
-          html += `<span class="diff-ok">${cTarget}</span>`;
-        } else {
-          html += `<span class="diff-bad">${cTyped || "_"}</span>`;
-        }
+      const len = Math.max(typed.length, target.length);
+      for (let i = 0; i < len; i++) {
+        const a = typed[i] || "";
+        const b = target[i] || "";
+        html += a.toLowerCase() === b.toLowerCase()
+          ? `<span class="diff-ok">${b}</span>`
+          : `<span class="diff-bad">${a || "_"}</span>`;
       }
       return html;
     }
 
+    function renderDayChips(words) {
+      dayWordList.innerHTML = "";
+      words.forEach((w, idx) => {
+        const chip = document.createElement("div");
+        chip.className = "word-chip" + (idx === cardIndex ? " active-chip" : "");
+        chip.innerHTML = `<span>${w.w}</span><span style="color:var(--muted);font-size:0.74rem;">${w.l}</span>`;
+        chip.onclick = () => {
+          cardIndex = idx;
+          cardFlipped = false;
+          renderStudy();
+        };
+        dayWordList.appendChild(chip);
+      });
+    }
+
     function renderStudy() {
       const dayObj = DAYS_DATA[activeDay - 1];
-      const item = dayObj.words[cardIndex % dayObj.words.length];
-      activeDayTitle.textContent = `Day ${activeDay}`;
+      const words = dayObj.words;
+      const item = words[cardIndex % words.length];
+      const meaning = getMeaning(item);
+
+      activeDayTitle.textContent = `Day ${activeDay} (${words.length} words)`;
       markDayBtn.textContent = userState.completedDays.includes(activeDay)
         ? "Completed ✓ (Undo)"
         : "Mark Day Completed";
 
-      userState.reviewed[item.word] = true;
+      userState.reviewed[item.w.toLowerCase()] = true;
       saveUser();
+      renderDayChips(words);
 
       if (activeMode === "flashcards") {
         studyContent.innerHTML = `
           <div class="flashcard" id="flashcardBox">
-            <span class="word-level">${item.level} • ${item.pos}</span>
-            <div class="word-main">${item.word}</div>
-            <div class="word-meaning">${cardFlipped ? item.meaning : "Tap card to reveal the meaning"}</div>
+            <span class="word-level">${item.l} • ${item.p}</span>
+            <div class="word-main">${item.w}</div>
+            <div class="word-meaning">${cardFlipped ? meaning : "Tap card to reveal definition & level"}</div>
           </div>
           <div class="card-controls">
-            <button class="btn btn-ghost" id="prevWordBtn" type="button">← Previous</button>
+            <button class="btn btn-ghost" id="prevBtn" type="button">← Previous</button>
             <button class="btn btn-ghost" id="speakBtn" type="button">Listen (US)</button>
-            <button class="btn btn-ghost" id="nextWordBtn" type="button">Next (${cardIndex + 1}/5) →</button>
+            <button class="btn btn-ghost" id="nextBtn" type="button">Next (${cardIndex + 1}/${words.length}) →</button>
           </div>
         `;
-        document.getElementById("flashcardBox").onclick = () => {
-          cardFlipped = !cardFlipped;
-          renderStudy();
-        };
-        document.getElementById("speakBtn").onclick = () => speakWord(item.word);
-        document.getElementById("prevWordBtn").onclick = () => {
-          cardIndex = (cardIndex - 1 + 5) % 5;
-          cardFlipped = false;
-          renderStudy();
-        };
-        document.getElementById("nextWordBtn").onclick = () => {
-          cardIndex = (cardIndex + 1) % 5;
-          cardFlipped = false;
-          renderStudy();
-        };
+        document.getElementById("flashcardBox").onclick = () => { cardFlipped = !cardFlipped; renderStudy(); };
+        document.getElementById("speakBtn").onclick = () => speakWord(item.w);
+        document.getElementById("prevBtn").onclick = () => { cardIndex = (cardIndex - 1 + words.length) % words.length; cardFlipped = false; renderStudy(); };
+        document.getElementById("nextBtn").onclick = () => { cardIndex = (cardIndex + 1) % words.length; cardFlipped = false; renderStudy(); };
       } else if (activeMode === "spelling") {
         studyContent.innerHTML = `
-          <p style="color: var(--muted); font-size: 0.92rem;">Meaning: <strong style="color: var(--text);">${item.meaning}</strong></p>
-          <button class="btn btn-ghost" id="spellListenBtn" style="margin-top: 12px;" type="button">Hear Pronunciation</button>
+          <p style="color:var(--muted);font-size:0.92rem;">Hint: <strong style="color:var(--text);">${meaning}</strong></p>
+          <button class="btn btn-ghost" id="spellListenBtn" style="margin-top:12px;" type="button">Hear Pronunciation</button>
           <input id="spellInput" class="input-box" type="text" placeholder="Type the exact word..." autocomplete="off" />
           <div class="card-controls">
             <button class="btn btn-ghost" id="checkSpellBtn" type="button">Check Spelling</button>
-            <button class="btn btn-ghost" id="nextSpellBtn" type="button">Next Word (${cardIndex + 1}/5) →</button>
+            <button class="btn btn-ghost" id="nextSpellBtn" type="button">Next (${cardIndex + 1}/${words.length}) →</button>
           </div>
           <div id="spellFeedback"></div>
         `;
-        document.getElementById("spellListenBtn").onclick = () => speakWord(item.word);
+        document.getElementById("spellListenBtn").onclick = () => speakWord(item.w);
         document.getElementById("checkSpellBtn").onclick = () => {
           const val = document.getElementById("spellInput").value.trim();
           const fb = document.getElementById("spellFeedback");
           if (!val) return;
-          if (val.toLowerCase() === item.word.toLowerCase()) {
+          if (val.toLowerCase() === item.w.toLowerCase()) {
             userState.spellingRight++;
-            fb.innerHTML = `<div class="feedback ok">Spot on! <strong>${item.word}</strong> is spelled correctly.</div>`;
+            fb.innerHTML = `<div class="feedback ok">Correct! <strong>${item.w}</strong></div>`;
           } else {
             userState.spellingWrong++;
-            if (!userState.missedWords.includes(item.word)) userState.missedWords.push(item.word);
-            fb.innerHTML = `<div class="feedback err">Close! Your spelling: ${buildSpellingDiff(val, item.word)}<br/>Correct word: <strong>${item.word}</strong></div>`;
+            if (!userState.missedWords.includes(item.w)) userState.missedWords.push(item.w);
+            fb.innerHTML = `<div class="feedback err">Mismatch: ${buildSpellingDiff(val, item.w)}<br/>Target: <strong>${item.w}</strong></div>`;
           }
           saveUser();
           updateStats();
         };
-        document.getElementById("nextSpellBtn").onclick = () => {
-          cardIndex = (cardIndex + 1) % 5;
-          renderStudy();
-        };
+        document.getElementById("nextSpellBtn").onclick = () => { cardIndex = (cardIndex + 1) % words.length; renderStudy(); };
       } else if (activeMode === "quiz") {
-        const distractors = CORE_WORDS.filter((w) => w.word !== item.word)
-          .sort(() => 0.5 - Math.random())
-          .slice(0, 3);
-        const options = [...distractors, item].sort(() => 0.5 - Math.random());
+        const pool = ALL_WORDS.filter((x) => x.w !== item.w);
+        const distractors = [];
+        for (let i = 0; i < 3; i++) {
+          distractors.push(pool[(cardIndex * 37 + activeDay * 13 + i * 71) % pool.length]);
+        }
+        const options = [item, ...distractors].sort((a, b) => a.w.localeCompare(b.w));
         studyContent.innerHTML = `
-          <div class="word-main" style="font-size: 1.7rem;">${item.word}</div>
-          <p style="color: var(--muted); font-size: 0.9rem;">Choose the best meaning:</p>
+          <div class="word-main" style="font-size:1.7rem;">${item.w}</div>
+          <p style="color:var(--muted);font-size:0.9rem;">Select the matching Oxford 5000 entry:</p>
           <div class="options-list" id="quizOptions"></div>
           <div id="quizFeedback"></div>
-          <div style="margin-top: 14px; text-align: right;">
-            <button class="btn btn-ghost" id="nextQuizBtn" type="button">Next Question (${cardIndex + 1}/5) →</button>
+          <div style="margin-top:14px;text-align:right;">
+            <button class="btn btn-ghost" id="nextQuizBtn" type="button">Next (${cardIndex + 1}/${words.length}) →</button>
           </div>
         `;
-        const optContainer = document.getElementById("quizOptions");
+        const c = document.getElementById("quizOptions");
         options.forEach((opt) => {
           const b = document.createElement("button");
           b.type = "button";
           b.className = "option-btn";
-          b.textContent = opt.meaning;
+          b.textContent = `${opt.p} • Level ${opt.l}`;
           b.onclick = () => {
-            if (opt.word === item.word) {
+            if (opt.w === item.w) {
               b.classList.add("correct");
-              document.getElementById("quizFeedback").innerHTML = `<div class="feedback ok">Correct!</div>`;
+              document.getElementById("quizFeedback").innerHTML = `<div class="feedback ok">Correct! ${item.w} (${item.p}, ${item.l})</div>`;
             } else {
               b.classList.add("wrong");
-              document.getElementById("quizFeedback").innerHTML = `<div class="feedback err">Not quite. Correct answer: ${item.meaning}</div>`;
+              document.getElementById("quizFeedback").innerHTML = `<div class="feedback err">Correct entry: ${item.p} • Level ${item.l}</div>`;
             }
           };
-          optContainer.appendChild(b);
+          c.appendChild(b);
         });
-        document.getElementById("nextQuizBtn").onclick = () => {
-          cardIndex = (cardIndex + 1) % 5;
-          renderStudy();
-        };
+        document.getElementById("nextQuizBtn").onclick = () => { cardIndex = (cardIndex + 1) % words.length; renderStudy(); };
       } else {
         studyContent.innerHTML = `
-          <p style="font-size: 1.08rem; margin-bottom: 10px;">${item.example}</p>
-          <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 12px;">Hint: ${item.meaning}</p>
-          <input id="sentInput" class="input-box" type="text" placeholder="Fill in the missing word..." autocomplete="off" />
+          <p style="font-size:1.06rem;margin-bottom:10px;">Use <strong>${item.w}</strong> (${item.p}, ${item.l}) in a sentence and check your spelling below:</p>
+          <input id="sentInput" class="input-box" type="text" placeholder="Type your sentence..." autocomplete="off" />
           <div class="card-controls">
-            <button class="btn btn-ghost" id="checkSentBtn" type="button">Check Answer</button>
-            <button class="btn btn-ghost" id="nextSentBtn" type="button">Next Sentence (${cardIndex + 1}/5) →</button>
+            <button class="btn btn-ghost" id="checkSentBtn" type="button">Verify Usage</button>
+            <button class="btn btn-ghost" id="nextSentBtn" type="button">Next (${cardIndex + 1}/${words.length}) →</button>
           </div>
           <div id="sentFeedback"></div>
         `;
         document.getElementById("checkSentBtn").onclick = () => {
           const val = document.getElementById("sentInput").value.trim().toLowerCase();
           const fb = document.getElementById("sentFeedback");
-          if (val === item.word.toLowerCase()) {
-            fb.innerHTML = `<div class="feedback ok">Perfect! "${item.example.replace("_____", item.word)}"</div>`;
+          if (val.includes(item.w.toLowerCase())) {
+            fb.innerHTML = `<div class="feedback ok">Great! Your sentence includes <strong>${item.w}</strong>.</div>`;
           } else {
-            fb.innerHTML = `<div class="feedback err">Expected word: <strong>${item.word}</strong></div>`;
+            fb.innerHTML = `<div class="feedback err">Make sure to include <strong>${item.w}</strong> in your sentence.</div>`;
           }
         };
-        document.getElementById("nextSentBtn").onclick = () => {
-          cardIndex = (cardIndex + 1) % 5;
-          renderStudy();
-        };
+        document.getElementById("nextSentBtn").onclick = () => { cardIndex = (cardIndex + 1) % words.length; renderStudy(); };
       }
     }
 
@@ -929,11 +525,8 @@
       renderStudy();
     }
 
-    // Auto-resume last name used on this device if present
     const lastUser = localStorage.getItem("oxford5000_last_user");
-    if (lastUser) {
-      loadUser(lastUser);
-    }
+    if (lastUser) loadUser(lastUser);
   </script>
 </body>
 </html>
